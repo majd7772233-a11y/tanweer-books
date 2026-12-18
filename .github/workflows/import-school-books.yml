@@ -1,0 +1,116 @@
+name: Import School Books (2014 + 2017)
+
+on:
+  workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: "Download and re-check every source archive (normally unnecessary)"
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-school-books.yml"
+      - "scripts/import_school_books.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: school-books-source-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    name: Crawl, extract, verify and publish textbook catalogue
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install RAR extraction tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y 7zip 7zip-rar
+          7z | head -n 3
+
+      - name: Install PDF validation and HTTP dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install requests pymupdf
+
+      - name: Import complete source catalogue
+        env:
+          FULL_REFRESH: ${{ inputs.full_refresh }}
+        run: |
+          if [ "$FULL_REFRESH" = "true" ]; then
+            python scripts/import_school_books.py --full-refresh
+          else
+            python scripts/import_school_books.py
+          fi
+
+      - name: Validate generated catalogues
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          old = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
+          full = json.loads(Path("catalog.v2.json").read_text(encoding="utf-8"))
+          manifest = json.loads(Path("source-manifest.json").read_text(encoding="utf-8"))
+          report = json.loads(Path("import-report.json").read_text(encoding="utf-8"))
+
+          assert old["version"] == 1 and old["books"], "Legacy compatible catalogue is empty"
+          assert full["version"] == 2 and full["books"], "Edition-aware catalogue is empty"
+          assert report["unique_pdf_assets"] > 0, "No PDF assets were verified"
+          assert {item["year"] for item in full["editions"]} == {2014, 2017}
+          assert all(book.get("download_url", "").startswith("https://github.com/") for book in full["books"])
+          assert all(len(book.get("sha256", "")) == 64 for book in full["books"])
+          assert len({book["id"] for book in full["books"]}) == len(full["books"]), "Duplicate edition-scoped book IDs"
+          assert manifest["total_book_records"] == len(full["books"])
+          print(json.dumps({
+              "legacy_catalog_books": len(old["books"]),
+              "complete_edition_books": len(full["books"]),
+              "unique_pdf_assets": report["unique_pdf_assets"],
+              "processed_archives": report["processed_archives"],
+              "unchanged_archives_skipped": report["unchanged_archives_skipped"],
+              "release_tag": report["release_tag"],
+          }, ensure_ascii=False, indent=2))
+          PY
+
+      - name: Commit refreshed catalogues and source manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json catalog.v2.json source-manifest.json import-report.json
+          if git diff --cached --quiet; then
+            echo "No catalogue or source-manifest changes to commit."
+          else
+            git commit -m "Import verified Yemen textbook source catalogue"
+            git push origin HEAD:main
+          fi
+
+      - name: Upload import report
+        if: always() && hashFiles('import-report.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: textbook-import-report
+          path: import-report.json
+          if-no-files-found: warn
+          retention-days: 30
