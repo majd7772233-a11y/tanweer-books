@@ -308,7 +308,9 @@ def inspect_archive(archive: Path, seven_zip: str) -> list[dict]:
     total = 0
     for record in records:
         name = record.get("Path", "")
-        if not name or name == archive.name:
+        # 7-Zip emits the archive itself as the first -slt record using its
+        # absolute extraction-runner path. It is not an archive member.
+        if not name or name == archive.name or Path(name).name == archive.name:
             continue
         normalized = name.replace("\\", "/")
         pure = PurePosixPath(normalized)
