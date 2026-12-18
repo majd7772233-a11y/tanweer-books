@@ -385,6 +385,7 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
         "subject_id": subject_id,
         "subject_name": subject_name,
         "subject_icon": subject_icon,
+        "asset_subject_token": asset_subject,
         "title": title,
         "part_number": part_number,
         "source_url": source_url,
@@ -497,28 +498,17 @@ def upload_missing_assets(owner: str, repo: str, books: list[dict], pdf_store: P
         if not local_pdf.is_file():
             # The source archive is unchanged but its asset is absent in the release.
             raise RuntimeError("A required PDF is not in the local processing cache and missing from the release: " + asset_name)
+        renamed = pdf_store / asset_name
+        if local_pdf.name != asset_name:
+            shutil.copy2(local_pdf, renamed)
+        else:
+            renamed = local_pdf
         result = subprocess.run(
-            ["gh", "release", "upload", RELEASE_TAG, str(local_pdf), "--clobber"],
+            ["gh", "release", "upload", RELEASE_TAG, str(renamed)],
             text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=600
         )
         if result.returncode != 0:
             raise RuntimeError("Asset upload failed for " + asset_name + ":\n" + result.stderr[-3000:])
-        # gh uses the local basename; rename inside the temp store to the canonical asset name.
-        if local_pdf.name != asset_name:
-            renamed = pdf_store / asset_name
-            shutil.copy2(local_pdf, renamed)
-            retry = subprocess.run(
-                ["gh", "release", "upload", RELEASE_TAG, str(renamed), "--clobber"],
-                text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=600
-            )
-            if retry.returncode != 0:
-                raise RuntimeError("Asset upload failed for canonical name " + asset_name + ":\n" + retry.stderr[-3000:])
-            delete = subprocess.run(
-                ["gh", "release", "delete-asset", RELEASE_TAG, local_pdf.name, "--yes"],
-                text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120
-            )
-            if delete.returncode != 0:
-                log("Warning: could not remove temporary-name asset " + local_pdf.name)
         existing.add(asset_name)
         log("Uploaded " + asset_name)
     release = gh_json(["release", "view", RELEASE_TAG, "--json", "id,isDraft,url,assets"])
@@ -678,9 +668,6 @@ def main() -> int:
     all_books = sorted(unique_books.values(), key=lambda b: (
         b["edition_year"], b["grade_id"], b["subject_id"], b["part_number"] or 0, b["id"]
     ))
-    if not all(Path(book["sha256"] + ".pdf").exists() for book in []):
-        pass
-
     release = upload_missing_assets(args.owner, args.repo, all_books, pdf_store)
     for book in all_books:
         book["release_tag"] = RELEASE_TAG
