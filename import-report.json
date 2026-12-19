@@ -1,0 +1,14 @@
+{
+  "completed_at": "2026-12-19T09:20:41Z",
+  "directories_visited": 44,
+  "source_files": 366,
+  "processed_archives": 366,
+  "unchanged_archives_skipped": 0,
+  "full_books_v2_count": 366,
+  "legacy_catalog_count": 242,
+  "unique_pdf_assets": 362,
+  "release_tag": "school-source-2014-2017",
+  "release_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/tag/school-source-2014-2017",
+  "fallback_release_untouched": "books-v1",
+  "legacy_catalog_limitation": "Android currently keys books by grade+subject+part; catalog.v2.json preserves all editions until the app migration supports edition_id."
+}
