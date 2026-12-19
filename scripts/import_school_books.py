@@ -520,12 +520,15 @@ def upload_missing_assets(owner: str, repo: str, books: list[dict], pdf_store: P
         raise RuntimeError("Release verification failed; missing assets: " + ", ".join(missing[:20]))
     # Publish only after every PDF asset has been uploaded and verified.
     if release.get("isDraft"):
-        patch = subprocess.run([
-            "gh", "api", f"repos/{owner}/{repo}/releases/{release['id']}",
-            "-X", "PATCH", "-F", "draft=false"
-        ], text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
-        if patch.returncode != 0:
-            raise RuntimeError("All assets uploaded but release could not be published:\n" + patch.stderr)
+        # Use the supported gh release edit command. The previous raw REST call
+        # returned 404 in Actions even though the draft release and all assets
+        # existed. This command resolves the release by its tag and publishes it.
+        publish = subprocess.run([
+            "gh", "release", "edit", RELEASE_TAG, "--draft=false",
+            "--repo", f"{owner}/{repo}"
+        ], text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=180)
+        if publish.returncode != 0:
+            raise RuntimeError("All assets uploaded but release could not be published:\\n" + publish.stderr)
         release = gh_json(["release", "view", RELEASE_TAG, "--json", "id,isDraft,url,assets"])
         if release.get("isDraft"):
             raise RuntimeError("Release still reports draft after publish operation.")
