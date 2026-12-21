@@ -2,7 +2,7 @@
   "schema_version": 2,
   "source_root": "https://class.appedtech.com/school/",
   "release_tag": "school-source-2014-2017",
-  "updated_at": "2026-12-19T09:20:41Z",
+  "updated_at": "2026-12-21T10:33:44Z",
   "directories_visited": [
     "https://class.appedtech.com/school/Student/Basic/",
     "https://class.appedtech.com/school/Student/Basic/2/",
@@ -59,7 +59,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/2/Mathematics2.rar": {
       "size_bytes": 7101731,
@@ -70,7 +71,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/2/Quran1.rar": {
       "size_bytes": 20155246,
@@ -81,7 +83,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/2/Quran2.rar": {
       "size_bytes": 19781755,
@@ -92,7 +95,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/2/Reading1.rar": {
       "size_bytes": 17019825,
@@ -103,7 +107,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/2/Reading2.rar": {
       "size_bytes": 13186150,
@@ -114,7 +119,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/2/Science.rar": {
       "size_bytes": 17185774,
@@ -125,7 +131,8 @@
       "edition_year": 2014,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Mathematics1.rar": {
       "size_bytes": 6612618,
@@ -136,7 +143,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Mathematics2.rar": {
       "size_bytes": 3597208,
@@ -147,7 +155,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Quran1.rar": {
       "size_bytes": 20371487,
@@ -158,7 +167,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Quran2.rar": {
       "size_bytes": 20081953,
@@ -169,7 +179,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Reading1.rar": {
       "size_bytes": 9564689,
@@ -180,7 +191,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Reading2.rar": {
       "size_bytes": 8879617,
@@ -191,7 +203,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Science.rar": {
       "size_bytes": 20460271,
@@ -202,7 +215,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/3/Socialstudies.rar": {
       "size_bytes": 10961662,
@@ -213,7 +227,8 @@
       "edition_year": 2014,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Arabic1.rar": {
       "size_bytes": 9178954,
@@ -224,7 +239,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Arabic2.rar": {
       "size_bytes": 11220432,
@@ -235,7 +251,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Islamic.rar": {
       "size_bytes": 5257397,
@@ -246,7 +263,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Mathematics1.rar": {
       "size_bytes": 3209042,
@@ -257,7 +275,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Mathematics2.rar": {
       "size_bytes": 1723690,
@@ -268,7 +287,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Quran.rar": {
       "size_bytes": 16551011,
@@ -279,7 +299,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Science1.rar": {
       "size_bytes": 10434482,
@@ -290,7 +311,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Science2.rar": {
       "size_bytes": 13001028,
@@ -301,7 +323,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/4/Socialstudies.rar": {
       "size_bytes": 7783880,
@@ -312,7 +335,8 @@
       "edition_year": 2014,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Arabic1.rar": {
       "size_bytes": 10780049,
@@ -323,7 +347,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Arabic2.rar": {
       "size_bytes": 7650914,
@@ -334,7 +359,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Geographic.rar": {
       "size_bytes": 8977183,
@@ -345,7 +371,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/History.rar": {
       "size_bytes": 21285906,
@@ -356,7 +383,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Islamic.rar": {
       "size_bytes": 6749468,
@@ -367,7 +395,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Mathematics1.rar": {
       "size_bytes": 2277841,
@@ -378,7 +407,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Mathematics2.rar": {
       "size_bytes": 2453619,
@@ -389,7 +419,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/NationalEducation.rar": {
       "size_bytes": 12163603,
@@ -400,7 +431,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Quran.rar": {
       "size_bytes": 29728128,
@@ -411,7 +443,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Science1.rar": {
       "size_bytes": 13960721,
@@ -422,7 +455,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/5/Science2.rar": {
       "size_bytes": 17837050,
@@ -433,7 +467,8 @@
       "edition_year": 2014,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Arabic1.rar": {
       "size_bytes": 9669868,
@@ -444,7 +479,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Arabic2.rar": {
       "size_bytes": 7266657,
@@ -455,7 +491,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Geographic.rar": {
       "size_bytes": 10722196,
@@ -466,7 +503,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/History.rar": {
       "size_bytes": 10927978,
@@ -477,7 +515,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Islamic.rar": {
       "size_bytes": 7055899,
@@ -488,7 +527,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Mathematics1.rar": {
       "size_bytes": 2520147,
@@ -499,7 +539,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Mathematics2.rar": {
       "size_bytes": 2406838,
@@ -510,7 +551,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/NationalEducation.rar": {
       "size_bytes": 21117161,
@@ -521,7 +563,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Quran.rar": {
       "size_bytes": 27205325,
@@ -532,7 +575,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Science1.rar": {
       "size_bytes": 13605643,
@@ -543,7 +587,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/6/Science2.rar": {
       "size_bytes": 16333586,
@@ -554,7 +599,8 @@
       "edition_year": 2014,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Arabic1.rar": {
       "size_bytes": 4912071,
@@ -565,7 +611,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Arabic2.rar": {
       "size_bytes": 4217905,
@@ -576,7 +623,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/EnglishPubils1.rar": {
       "size_bytes": 11033440,
@@ -587,7 +635,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/EnglishWork1.rar": {
       "size_bytes": 12707580,
@@ -598,7 +647,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Geographic.rar": {
       "size_bytes": 12060374,
@@ -609,7 +659,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/History1.rar": {
       "size_bytes": 7890106,
@@ -620,7 +671,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/History2.rar": {
       "size_bytes": 5953784,
@@ -631,7 +683,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Islamic1.rar": {
       "size_bytes": 7774722,
@@ -642,7 +695,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Islamic2.rar": {
       "size_bytes": 5374195,
@@ -653,7 +707,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Mathematics.rar": {
       "size_bytes": 2707672,
@@ -664,7 +719,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/NationalEducation.rar": {
       "size_bytes": 9195498,
@@ -675,7 +731,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Quran.rar": {
       "size_bytes": 39416255,
@@ -686,7 +743,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Science1.rar": {
       "size_bytes": 12384828,
@@ -697,7 +755,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/7/Science2.rar": {
       "size_bytes": 6613892,
@@ -708,7 +767,8 @@
       "edition_year": 2014,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Arabic1.rar": {
       "size_bytes": 4358208,
@@ -719,7 +779,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Arabic2.rar": {
       "size_bytes": 5292736,
@@ -730,7 +791,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/EnglishPubils2.rar": {
       "size_bytes": 20196089,
@@ -741,7 +803,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/EnglishWork2.rar": {
       "size_bytes": 9688370,
@@ -752,7 +815,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Geographic.rar": {
       "size_bytes": 9696106,
@@ -763,7 +827,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/History1.rar": {
       "size_bytes": 8434895,
@@ -774,7 +839,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/History2.rar": {
       "size_bytes": 6072457,
@@ -785,7 +851,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Islamic1.rar": {
       "size_bytes": 11652359,
@@ -796,7 +863,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Islamic2.rar": {
       "size_bytes": 12861092,
@@ -807,7 +875,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Mathematics1.rar": {
       "size_bytes": 1850559,
@@ -818,7 +887,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Mathematics2.rar": {
       "size_bytes": 2480669,
@@ -829,7 +899,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/NationalEducation.rar": {
       "size_bytes": 10095067,
@@ -840,7 +911,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Quran.rar": {
       "size_bytes": 22777756,
@@ -851,7 +923,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Science1.rar": {
       "size_bytes": 11247319,
@@ -862,7 +935,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/8/Science2.rar": {
       "size_bytes": 7159732,
@@ -873,7 +947,8 @@
       "edition_year": 2014,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Arabic1.rar": {
       "size_bytes": 5768082,
@@ -884,7 +959,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Arabic2.rar": {
       "size_bytes": 2744564,
@@ -895,7 +971,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/EnglishPubils3.rar": {
       "size_bytes": 11952748,
@@ -906,7 +983,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/EnglishWork3.rar": {
       "size_bytes": 12970448,
@@ -917,7 +995,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Geographic.rar": {
       "size_bytes": 13976475,
@@ -928,7 +1007,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/History1.rar": {
       "size_bytes": 6868093,
@@ -939,7 +1019,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/History2.rar": {
       "size_bytes": 11450895,
@@ -950,7 +1031,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Islamic1.rar": {
       "size_bytes": 18969820,
@@ -961,7 +1043,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Islamic2.rar": {
       "size_bytes": 23167362,
@@ -972,7 +1055,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Mathematics1.rar": {
       "size_bytes": 1909606,
@@ -983,7 +1067,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Mathematics2.rar": {
       "size_bytes": 2181601,
@@ -994,7 +1079,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/NationalEducation.rar": {
       "size_bytes": 9636195,
@@ -1005,7 +1091,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Quran1.rar": {
       "size_bytes": 25739571,
@@ -1016,7 +1103,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Science1.rar": {
       "size_bytes": 16104590,
@@ -1027,7 +1115,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Basic/9/Science2.rar": {
       "size_bytes": 12018682,
@@ -1038,7 +1127,8 @@
       "edition_year": 2014,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Arabic/Literature1.rar": {
       "size_bytes": 3808075,
@@ -1049,7 +1139,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Arabic/Literature2.rar": {
       "size_bytes": 5017015,
@@ -1060,7 +1151,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Arabic/Reading1.rar": {
       "size_bytes": 1783708,
@@ -1071,7 +1163,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Arabic/Reading2.rar": {
       "size_bytes": 1719418,
@@ -1082,7 +1175,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Arabic/Syntax1.rar": {
       "size_bytes": 3223365,
@@ -1093,7 +1187,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Arabic/Syntax2.rar": {
       "size_bytes": 3220453,
@@ -1104,7 +1199,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Biology/neighborhoods.rar": {
       "size_bytes": 10116688,
@@ -1115,7 +1211,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Biology/neighborhoodsactivities.rar": {
       "size_bytes": 6464035,
@@ -1126,7 +1223,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Chemistry/Chemistry.rar": {
       "size_bytes": 8598797,
@@ -1137,7 +1235,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Chemistry/Chemistryactivities.rar": {
       "size_bytes": 1999852,
@@ -1148,7 +1247,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Computer/Computer.rar": {
       "size_bytes": 5989329,
@@ -1159,7 +1259,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/English/English1.rar": {
       "size_bytes": 2016523,
@@ -1170,7 +1271,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/English/English2.rar": {
       "size_bytes": 934412,
@@ -1181,7 +1283,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Islamic/Eman.rar": {
       "size_bytes": 9072772,
@@ -1192,7 +1295,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Islamic/Hadith.rar": {
       "size_bytes": 12118899,
@@ -1203,7 +1307,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Islamic/SirProphet.rar": {
       "size_bytes": 4617064,
@@ -1214,7 +1319,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Mathematics/Mathematics1.rar": {
       "size_bytes": 2978160,
@@ -1225,7 +1331,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Mathematics/Mathematics2.rar": {
       "size_bytes": 3065150,
@@ -1236,7 +1343,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Mathematics/Mathematics3.rar": {
       "size_bytes": 3048766,
@@ -1247,7 +1355,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Physics/Physics.rar": {
       "size_bytes": 4941560,
@@ -1258,7 +1367,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Physics/physicsactivities.rar": {
       "size_bytes": 2621924,
@@ -1269,7 +1379,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/Quran/Quran.rar": {
       "size_bytes": 45762397,
@@ -1280,7 +1391,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/SocialIssues/Geographic/Geographic.rar": {
       "size_bytes": 23366880,
@@ -1291,7 +1403,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/SocialIssues/History/History1.rar": {
       "size_bytes": 7194325,
@@ -1302,7 +1415,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/SocialIssues/History/History2.rar": {
       "size_bytes": 5719325,
@@ -1313,7 +1427,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/10/SocialIssues/YmeniSociety/YmeniSociety.rar": {
       "size_bytes": 2916891,
@@ -1324,7 +1439,8 @@
       "edition_year": 2014,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Eman.rar": {
       "size_bytes": 17391912,
@@ -1335,7 +1451,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/English1.rar": {
       "size_bytes": 1286337,
@@ -1346,7 +1463,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/English2.rar": {
       "size_bytes": 820102,
@@ -1357,7 +1475,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Hadith1.rar": {
       "size_bytes": 4339994,
@@ -1368,7 +1487,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Hadith2.rar": {
       "size_bytes": 6007001,
@@ -1379,7 +1499,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/Geography.rar": {
       "size_bytes": 10952175,
@@ -1390,7 +1511,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/History1.rar": {
       "size_bytes": 8425787,
@@ -1401,7 +1523,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/History2.rar": {
       "size_bytes": 6107166,
@@ -1412,7 +1535,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/Mathematics.rar": {
       "size_bytes": 2211383,
@@ -1423,7 +1547,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/Mathematics3.rar": {
       "size_bytes": 1336754,
@@ -1434,7 +1559,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/Principleseconomy.rar": {
       "size_bytes": 5054861,
@@ -1445,7 +1571,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Literary/Sociology.rar": {
       "size_bytes": 1477181,
@@ -1456,7 +1583,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Quran1.rar": {
       "size_bytes": 18413930,
@@ -1467,7 +1595,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Quran2.rar": {
       "size_bytes": 12915729,
@@ -1478,7 +1607,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Reading1.rar": {
       "size_bytes": 1846721,
@@ -1489,7 +1619,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Reading2.rar": {
       "size_bytes": 2338884,
@@ -1500,7 +1631,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Chemistry.rar": {
       "size_bytes": 9143582,
@@ -1511,7 +1643,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Chemistryactivities.rar": {
       "size_bytes": 4519385,
@@ -1522,7 +1655,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Computer.rar": {
       "size_bytes": 5111444,
@@ -1533,7 +1667,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Mathematics1.rar": {
       "size_bytes": 2348161,
@@ -1544,7 +1679,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Mathematics2.rar": {
       "size_bytes": 2012621,
@@ -1555,7 +1691,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Mathematics3.rar": {
       "size_bytes": 1871834,
@@ -1566,7 +1703,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/Physics.rar": {
       "size_bytes": 2086523,
@@ -1577,7 +1715,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/neighborhoods.rar": {
       "size_bytes": 9767874,
@@ -1588,7 +1727,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/neighborhoodsactivities.rar": {
       "size_bytes": 3053417,
@@ -1599,7 +1739,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Scientific/physicsactivities.rar": {
       "size_bytes": 2886119,
@@ -1610,7 +1751,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/SirProphet1.rar": {
       "size_bytes": 3199913,
@@ -1621,7 +1763,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/SirProphet2.rar": {
       "size_bytes": 3128719,
@@ -1632,7 +1775,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Syntax1.rar": {
       "size_bytes": 5412257,
@@ -1643,7 +1787,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Syntax2.rar": {
       "size_bytes": 7316501,
@@ -1654,7 +1799,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Texts1.rar": {
       "size_bytes": 6935636,
@@ -1665,7 +1811,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/11/Texts2.rar": {
       "size_bytes": 6230705,
@@ -1676,7 +1823,8 @@
       "edition_year": 2014,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Eman.rar": {
       "size_bytes": 8224367,
@@ -1687,7 +1835,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/English1.rar": {
       "size_bytes": 937759,
@@ -1698,7 +1847,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/English2.rar": {
       "size_bytes": 619603,
@@ -1709,7 +1859,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Hadith.rar": {
       "size_bytes": 9768713,
@@ -1720,7 +1871,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/Geography.rar": {
       "size_bytes": 15645977,
@@ -1731,7 +1883,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/History.rar": {
       "size_bytes": 10753655,
@@ -1742,7 +1895,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/Logic.rar": {
       "size_bytes": 2011479,
@@ -1753,7 +1907,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/Mathematics.rar": {
       "size_bytes": 2344963,
@@ -1764,7 +1919,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/Mathematics3.rar": {
       "size_bytes": 2415962,
@@ -1775,7 +1931,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/PrinciplesPhilosophy.rar": {
       "size_bytes": 3437914,
@@ -1786,7 +1943,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/Principlescartography.rar": {
       "size_bytes": 20078091,
@@ -1797,7 +1955,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Literary/Psychology.rar": {
       "size_bytes": 4245077,
@@ -1808,7 +1967,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Quran.rar": {
       "size_bytes": 26601034,
@@ -1819,7 +1979,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Reading.rar": {
       "size_bytes": 2709780,
@@ -1830,7 +1991,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/Chemistry.rar": {
       "size_bytes": 8320406,
@@ -1841,7 +2003,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/Chemistryactivities.rar": {
       "size_bytes": 4053005,
@@ -1852,7 +2015,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/Mathematics.rar": {
       "size_bytes": 5112411,
@@ -1863,7 +2027,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/Mathematics3.rar": {
       "size_bytes": 2614647,
@@ -1874,7 +2039,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/Physics.rar": {
       "size_bytes": 12205787,
@@ -1885,7 +2051,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/neighborhoods.rar": {
       "size_bytes": 27497124,
@@ -1896,7 +2063,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/neighborhoodsactivities.rar": {
       "size_bytes": 5129350,
@@ -1907,7 +2075,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Scientific/physicsactivities.rar": {
       "size_bytes": 3075979,
@@ -1918,7 +2087,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/SirProphet.rar": {
       "size_bytes": 5129121,
@@ -1929,7 +2099,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Syntax.rar": {
       "size_bytes": 10671490,
@@ -1940,7 +2111,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/Student/Secondary/12/Texts.rar": {
       "size_bytes": 3314394,
@@ -1951,7 +2123,8 @@
       "edition_year": 2014,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/islamic_1st.rar": {
       "size_bytes": 10702958,
@@ -1962,7 +2135,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/mathematics_part1_1th.rar": {
       "size_bytes": 6312585,
@@ -1973,7 +2147,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/mathematics_part2_1th.rar": {
       "size_bytes": 6982369,
@@ -1984,7 +2159,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/quran_1st.rar": {
       "size_bytes": 14590876,
@@ -1995,7 +2171,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/reading_part1_1th.rar": {
       "size_bytes": 18264847,
@@ -2006,7 +2183,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/reading_part2_1th.rar": {
       "size_bytes": 22706236,
@@ -2017,7 +2195,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/science_1st.rar": {
       "size_bytes": 8657281,
@@ -2028,7 +2207,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/science_part1_1th-old.rar": {
       "size_bytes": 3813638,
@@ -2039,7 +2219,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/science_part1_1th.rar": {
       "size_bytes": 8657287,
@@ -2050,7 +2231,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_1/science_part2_1th.rar": {
       "size_bytes": 4910774,
@@ -2061,7 +2243,8 @@
       "edition_year": 2017,
       "grade_id": 1,
       "grade_label": "1",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/al_eiman_10th.rar": {
       "size_bytes": 12742979,
@@ -2072,7 +2255,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/al_hadith_fikh_10th.rar": {
       "size_bytes": 17786050,
@@ -2083,7 +2267,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/al_sira_10th.rar": {
       "size_bytes": 8636424,
@@ -2094,7 +2279,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/biology_10th.rar": {
       "size_bytes": 8137246,
@@ -2105,7 +2291,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/biology_actions_10th.rar": {
       "size_bytes": 12466395,
@@ -2116,7 +2303,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/chemistry_10th.rar": {
       "size_bytes": 9808410,
@@ -2127,7 +2315,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/chemistry_actions_10th.rar": {
       "size_bytes": 4185190,
@@ -2138,7 +2327,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/computer_10th.rar": {
       "size_bytes": 4348744,
@@ -2149,7 +2339,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/english_pubils_10th.rar": {
       "size_bytes": 11859329,
@@ -2160,7 +2351,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/english_work_10th.rar": {
       "size_bytes": 5654286,
@@ -2171,7 +2363,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/exercise_mathematic_10th.rar": {
       "size_bytes": 4841373,
@@ -2182,7 +2375,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/geographic_10th.rar": {
       "size_bytes": 11320077,
@@ -2193,7 +2387,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/history_part1_10th.rar": {
       "size_bytes": 6759193,
@@ -2204,7 +2399,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/history_part2_10th.rar": {
       "size_bytes": 2837551,
@@ -2215,7 +2411,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/holy_quran_10th.rar": {
       "size_bytes": 32123745,
@@ -2226,7 +2423,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/mathematic_part1_10th.rar": {
       "size_bytes": 3227505,
@@ -2237,7 +2435,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/mathematic_part2_10th.rar": {
       "size_bytes": 3447520,
@@ -2248,7 +2447,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/nahw_part1_10th.rar": {
       "size_bytes": 5085386,
@@ -2259,7 +2459,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/nahw_part2_10th.rar": {
       "size_bytes": 4193361,
@@ -2270,7 +2471,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/nosos_part1_10th.rar": {
       "size_bytes": 5441646,
@@ -2281,7 +2483,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/nosos_part2_10th.rar": {
       "size_bytes": 5496850,
@@ -2292,7 +2495,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/physical_10th.rar": {
       "size_bytes": 12135658,
@@ -2303,7 +2507,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/physical_actions_10th.rar": {
       "size_bytes": 7283738,
@@ -2314,7 +2519,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/reading_part1_10th.rar": {
       "size_bytes": 2767331,
@@ -2325,7 +2531,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/reading_part2_10th.rar": {
       "size_bytes": 4115441,
@@ -2336,7 +2543,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_10/yemeni_society_10th.rar": {
       "size_bytes": 5708100,
@@ -2347,7 +2555,8 @@
       "edition_year": 2017,
       "grade_id": 10,
       "grade_label": "10",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/al_eiman_11th.rar": {
       "size_bytes": 19091129,
@@ -2358,7 +2567,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/al_hadith_fikh_part1_11th.rar": {
       "size_bytes": 6152296,
@@ -2369,7 +2579,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/al_hadith_fikh_part2_11th.rar": {
       "size_bytes": 8148681,
@@ -2380,7 +2591,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/al_sira_part1_11th.rar": {
       "size_bytes": 3652774,
@@ -2391,7 +2603,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/al_sira_part2_11th.rar": {
       "size_bytes": 4838633,
@@ -2402,7 +2615,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/biology_11th.rar": {
       "size_bytes": 9698507,
@@ -2413,7 +2627,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/biology_actions_11th.rar": {
       "size_bytes": 6728382,
@@ -2424,7 +2639,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/chemistry_11th.rar": {
       "size_bytes": 8969007,
@@ -2435,7 +2651,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/chemistry_actions_11th.rar": {
       "size_bytes": 5165724,
@@ -2446,7 +2663,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/computer_11th.rar": {
       "size_bytes": 5159089,
@@ -2457,7 +2675,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/economic_11th.rar": {
       "size_bytes": 5721757,
@@ -2468,7 +2687,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/english_pubils_11th.rar": {
       "size_bytes": 2084102,
@@ -2479,7 +2699,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/english_work_11th.rar": {
       "size_bytes": 1511434,
@@ -2490,7 +2711,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/exercise_mathe_11th.rar": {
       "size_bytes": 5939789,
@@ -2501,7 +2723,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/exercise_mathematic_lit_11th.rar": {
       "size_bytes": 2109044,
@@ -2512,7 +2735,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/geographic_11th.rar": {
       "size_bytes": 10187526,
@@ -2523,7 +2747,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/history_part1_11th.rar": {
       "size_bytes": 9694120,
@@ -2534,7 +2759,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/history_part2_11th.rar": {
       "size_bytes": 3866410,
@@ -2545,7 +2771,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/holy_quran_part1_11th.rar": {
       "size_bytes": 19080989,
@@ -2556,7 +2783,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/holy_quran_part2_11th.rar": {
       "size_bytes": 14224182,
@@ -2567,7 +2795,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/mathematic_lit_11th.rar": {
       "size_bytes": 4010044,
@@ -2578,7 +2807,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/mathematic_part1_11th.rar": {
       "size_bytes": 6099095,
@@ -2589,7 +2819,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/mathematic_part2_11th.rar": {
       "size_bytes": 7690074,
@@ -2600,7 +2831,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/nahw_part1_11th.rar": {
       "size_bytes": 8049437,
@@ -2611,7 +2843,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/nahw_part2_11th.rar": {
       "size_bytes": 7412747,
@@ -2622,7 +2855,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/nosos_part1_11th.rar": {
       "size_bytes": 12490676,
@@ -2633,7 +2867,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/nosos_part2_11th.rar": {
       "size_bytes": 10640429,
@@ -2644,7 +2879,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/physical_11th.rar": {
       "size_bytes": 8546580,
@@ -2655,7 +2891,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/physical_actions_11th.rar": {
       "size_bytes": 4027714,
@@ -2666,7 +2903,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/reading_part1_11th.rar": {
       "size_bytes": 4896882,
@@ -2677,7 +2915,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/reading_part2_11th.rar": {
       "size_bytes": 5529078,
@@ -2688,7 +2927,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_11/sociology_11th.rar": {
       "size_bytes": 2209630,
@@ -2699,7 +2939,8 @@
       "edition_year": 2017,
       "grade_id": 11,
       "grade_label": "11",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/al_eiman_12th.rar": {
       "size_bytes": 8278883,
@@ -2710,7 +2951,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/al_hadith_fikh_12th.rar": {
       "size_bytes": 14886116,
@@ -2721,7 +2963,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/al_sira_12th.rar": {
       "size_bytes": 5120483,
@@ -2732,7 +2975,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/biology_12th.rar": {
       "size_bytes": 16933910,
@@ -2743,7 +2987,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/biology_actions_12th.rar": {
       "size_bytes": 10046684,
@@ -2754,7 +2999,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/chemistry_12th.rar": {
       "size_bytes": 8987882,
@@ -2765,7 +3011,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/chemistry_actions_12th.rar": {
       "size_bytes": 3468674,
@@ -2776,7 +3023,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/english_pubils_12th.rar": {
       "size_bytes": 1631284,
@@ -2787,7 +3035,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/english_work_12th.rar": {
       "size_bytes": 1255627,
@@ -2798,7 +3047,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/exercise_mathe_12th.rar": {
       "size_bytes": 5493450,
@@ -2809,7 +3059,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/exercise_mathematic_lit_12th.rar": {
       "size_bytes": 3013208,
@@ -2820,7 +3071,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/f11.rar": {
       "size_bytes": 194873,
@@ -2831,7 +3083,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/geographic_12th.rar": {
       "size_bytes": 9968101,
@@ -2842,7 +3095,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/history_12th.rar": {
       "size_bytes": 11827260,
@@ -2853,7 +3107,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/holy_quran_12th.rar": {
       "size_bytes": 29311653,
@@ -2864,7 +3119,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/logic_science_12th.rar": {
       "size_bytes": 2263516,
@@ -2875,7 +3131,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/mathematic_12th.rar": {
       "size_bytes": 8136301,
@@ -2886,7 +3143,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/mathematic_lit_12th.rar": {
       "size_bytes": 2573843,
@@ -2897,7 +3155,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/nahw_12th.rar": {
       "size_bytes": 17652795,
@@ -2908,7 +3167,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/nosos_12th.rar": {
       "size_bytes": 4599035,
@@ -2919,7 +3179,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/phylasophy_12th.rar": {
       "size_bytes": 5267550,
@@ -2930,7 +3191,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/physical_12th.rar": {
       "size_bytes": 11693753,
@@ -2941,7 +3203,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/physical_actions_12th.rar": {
       "size_bytes": 6552225,
@@ -2952,7 +3215,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/psychology_12th.rar": {
       "size_bytes": 5984831,
@@ -2963,7 +3227,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/reading_12th.rar": {
       "size_bytes": 4802487,
@@ -2974,7 +3239,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_12/science_the_map_12th.rar": {
       "size_bytes": 20459692,
@@ -2985,7 +3251,8 @@
       "edition_year": 2017,
       "grade_id": 12,
       "grade_label": "12",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/islamic_2nd.rar": {
       "size_bytes": 7424677,
@@ -2996,7 +3263,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/mathematics_part1_2th.rar": {
       "size_bytes": 6817499,
@@ -3007,7 +3275,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/mathematics_part2_2th.rar": {
       "size_bytes": 6565112,
@@ -3018,7 +3287,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/quran_2nd.rar": {
       "size_bytes": 9635187,
@@ -3029,7 +3299,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/reading_part1_2th.rar": {
       "size_bytes": 17012963,
@@ -3040,7 +3311,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/reading_part2_2th.rar": {
       "size_bytes": 9187626,
@@ -3051,7 +3323,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/science_2nd.rar": {
       "size_bytes": 9978445,
@@ -3062,7 +3335,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_2/science_part1_2th.rar": {
       "size_bytes": 5605997,
@@ -3073,7 +3347,8 @@
       "edition_year": 2017,
       "grade_id": 2,
       "grade_label": "2",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/islamic_3th.rar": {
       "size_bytes": 17154853,
@@ -3084,7 +3359,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/mathematics_part1_3th.rar": {
       "size_bytes": 8168281,
@@ -3095,7 +3371,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/mathematics_part2_3th.rar": {
       "size_bytes": 8838183,
@@ -3106,7 +3383,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/quran_3th.rar": {
       "size_bytes": 15685080,
@@ -3117,7 +3395,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/reading_part1_3th.rar": {
       "size_bytes": 6291890,
@@ -3128,7 +3407,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/reading_part2_3th.rar": {
       "size_bytes": 8067396,
@@ -3139,7 +3419,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/science_3rd.rar": {
       "size_bytes": 17243915,
@@ -3150,7 +3431,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/science_part1_3th.rar": {
       "size_bytes": 9095464,
@@ -3161,7 +3443,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/science_part2_3th.rar": {
       "size_bytes": 8271299,
@@ -3172,7 +3455,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_3/social_studies_3th.rar": {
       "size_bytes": 4925969,
@@ -3183,7 +3467,8 @@
       "edition_year": 2017,
       "grade_id": 3,
       "grade_label": "3",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/arabic_part1_4th.rar": {
       "size_bytes": 5660747,
@@ -3194,7 +3479,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/arabic_part2_4th.rar": {
       "size_bytes": 7798284,
@@ -3205,7 +3491,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/islamic_4th.rar": {
       "size_bytes": 8623356,
@@ -3216,7 +3503,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/mathematics_part1_4th.rar": {
       "size_bytes": 6132576,
@@ -3227,7 +3515,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/mathematics_part2_4th.rar": {
       "size_bytes": 4305262,
@@ -3238,7 +3527,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/quran_4th.rar": {
       "size_bytes": 11940587,
@@ -3249,7 +3539,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/science_part1_4th.rar": {
       "size_bytes": 8587936,
@@ -3260,7 +3551,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/science_part2_4th.rar": {
       "size_bytes": 10454748,
@@ -3271,7 +3563,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_4/social_studies_4th.rar": {
       "size_bytes": 4683392,
@@ -3282,7 +3575,8 @@
       "edition_year": 2017,
       "grade_id": 4,
       "grade_label": "4",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/arabic_part1_5th.rar": {
       "size_bytes": 4404519,
@@ -3293,7 +3587,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/arabic_part2_5th.rar": {
       "size_bytes": 4978402,
@@ -3304,7 +3599,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/geographic_5th.rar": {
       "size_bytes": 9297610,
@@ -3315,7 +3611,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/history_5th.rar": {
       "size_bytes": 9077681,
@@ -3326,7 +3623,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/islamic_5th.rar": {
       "size_bytes": 9388158,
@@ -3337,7 +3635,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/mathematics_part1_5th.rar": {
       "size_bytes": 3433759,
@@ -3348,7 +3647,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/mathematics_part2_5th.rar": {
       "size_bytes": 3160885,
@@ -3359,7 +3659,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/national_education_5th.rar": {
       "size_bytes": 23485936,
@@ -3370,7 +3671,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/quran_5th.rar": {
       "size_bytes": 18228240,
@@ -3381,7 +3683,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/science_part1_5th.rar": {
       "size_bytes": 14234728,
@@ -3392,7 +3695,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_5/science_part2_5th.rar": {
       "size_bytes": 12052345,
@@ -3403,7 +3707,8 @@
       "edition_year": 2017,
       "grade_id": 5,
       "grade_label": "5",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/arabic_part1_6th.rar": {
       "size_bytes": 23188044,
@@ -3414,7 +3719,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/arabic_part2_6th.rar": {
       "size_bytes": 9410081,
@@ -3425,7 +3731,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/geographic_6th.rar": {
       "size_bytes": 15750012,
@@ -3436,7 +3743,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/history_6th.rar": {
       "size_bytes": 8025215,
@@ -3447,7 +3755,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/islamic_6th.rar": {
       "size_bytes": 10043472,
@@ -3458,7 +3767,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/mathematics_part1_6th.rar": {
       "size_bytes": 6957356,
@@ -3469,7 +3779,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/mathematics_part2_6th.rar": {
       "size_bytes": 4600934,
@@ -3480,7 +3791,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/national_education_6th.rar": {
       "size_bytes": 3469716,
@@ -3491,7 +3803,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/quran_6th.rar": {
       "size_bytes": 18735180,
@@ -3502,7 +3815,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/science_part1_6th.rar": {
       "size_bytes": 6772641,
@@ -3513,7 +3827,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_6/science_part2_6th.rar": {
       "size_bytes": 15459338,
@@ -3524,7 +3839,8 @@
       "edition_year": 2017,
       "grade_id": 6,
       "grade_label": "6",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/Arabic_part1_7th_.rar": {
       "size_bytes": 9505856,
@@ -3535,7 +3851,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/Arabic_part2_7th_.rar": {
       "size_bytes": 8142488,
@@ -3546,7 +3863,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/Islamic_part1_7th.rar": {
       "size_bytes": 8464958,
@@ -3557,7 +3875,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/Islamic_part2_7th.rar": {
       "size_bytes": 13466710,
@@ -3568,7 +3887,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/english_%20Crescent%20handwriting%20_7th.rar": {
       "size_bytes": 3847988,
@@ -3579,7 +3899,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/english_pubils_7th.rar": {
       "size_bytes": 11288431,
@@ -3590,7 +3911,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/english_work_7th.rar": {
       "size_bytes": 7333410,
@@ -3601,7 +3923,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/english_work_Crescent%20handwriting_7th.rar": {
       "size_bytes": 11151346,
@@ -3612,7 +3935,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/geographic_7th.rar": {
       "size_bytes": 6297035,
@@ -3623,7 +3947,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/history_part1_7th.rar": {
       "size_bytes": 5321754,
@@ -3634,7 +3959,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/history_part2_7th.rar": {
       "size_bytes": 6109368,
@@ -3645,7 +3971,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/mathematic_7th.rar": {
       "size_bytes": 5676641,
@@ -3656,7 +3983,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/quran_7th.rar": {
       "size_bytes": 117486358,
@@ -3667,7 +3995,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/science_7th.rar": {
       "size_bytes": 8836811,
@@ -3678,7 +4007,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/science_part2_7th.rar": {
       "size_bytes": 6340074,
@@ -3689,7 +4019,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_7/social_edu_7th.rar": {
       "size_bytes": 3445463,
@@ -3700,7 +4031,8 @@
       "edition_year": 2017,
       "grade_id": 7,
       "grade_label": "7",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/arabic_part1_8th.rar": {
       "size_bytes": 24095319,
@@ -3711,7 +4043,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/arabic_part2_8th.rar": {
       "size_bytes": 32323148,
@@ -3722,7 +4055,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/english_pubils_8th.rar": {
       "size_bytes": 20196098,
@@ -3733,7 +4067,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/english_work_8th.rar": {
       "size_bytes": 5419141,
@@ -3744,7 +4079,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/geographic_8th.rar": {
       "size_bytes": 6828398,
@@ -3755,7 +4091,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/history_part1_8th.rar": {
       "size_bytes": 5727209,
@@ -3766,7 +4103,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/history_part2_8th.rar": {
       "size_bytes": 5318084,
@@ -3777,7 +4115,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/islamic_part1_8th.rar": {
       "size_bytes": 13304496,
@@ -3788,7 +4127,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/islamic_part2_8th.rar": {
       "size_bytes": 15961675,
@@ -3799,7 +4139,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/mathematics_part1_8th.rar": {
       "size_bytes": 4986163,
@@ -3810,7 +4151,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/mathematics_part2_8th.rar": {
       "size_bytes": 5509067,
@@ -3821,7 +4163,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/national_education_8th.rar": {
       "size_bytes": 5649681,
@@ -3832,7 +4175,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/quran_8th.rar": {
       "size_bytes": 16353951,
@@ -3843,7 +4187,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/science_part1_8th.rar": {
       "size_bytes": 8924640,
@@ -3854,7 +4199,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_8/science_part2_8th.rar": {
       "size_bytes": 6527012,
@@ -3865,7 +4211,8 @@
       "edition_year": 2017,
       "grade_id": 8,
       "grade_label": "8",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/arabic_part1_8th.rar": {
       "size_bytes": 24095319,
@@ -3876,7 +4223,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/arabic_part1_9th.rar": {
       "size_bytes": 12853308,
@@ -3887,7 +4235,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/arabic_part2_9th.rar": {
       "size_bytes": 15274935,
@@ -3898,7 +4247,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/english_pubils_9th.rar": {
       "size_bytes": 10188150,
@@ -3909,7 +4259,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/english_work_9th.rar": {
       "size_bytes": 12970457,
@@ -3920,7 +4271,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/geographic_9th.rar": {
       "size_bytes": 5267786,
@@ -3931,7 +4283,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/history_part1_9th.rar": {
       "size_bytes": 5434517,
@@ -3942,7 +4295,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/history_part2_9th.rar": {
       "size_bytes": 6347725,
@@ -3953,7 +4307,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/islamic_part1_9th.rar": {
       "size_bytes": 11828768,
@@ -3964,7 +4319,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/islamic_part2_9th.rar": {
       "size_bytes": 16080070,
@@ -3975,7 +4331,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/mathematics_part1_9th.rar": {
       "size_bytes": 6043038,
@@ -3986,7 +4343,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/mathematics_part2_9th.rar": {
       "size_bytes": 5707762,
@@ -3997,7 +4355,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/national_education_9th.rar": {
       "size_bytes": 1898523,
@@ -4008,7 +4367,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/quran_9th.rar": {
       "size_bytes": 14396348,
@@ -4019,7 +4379,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/science_part1_9th.rar": {
       "size_bytes": 7721884,
@@ -4030,7 +4391,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_9/science_part2_9th.rar": {
       "size_bytes": 11766258,
@@ -4041,7 +4403,8 @@
       "edition_year": 2017,
       "grade_id": 9,
       "grade_label": "9",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_kg/kg3-4.rar": {
       "size_bytes": 11073123,
@@ -4052,7 +4415,8 @@
       "edition_year": 2017,
       "grade_id": 0,
       "grade_label": "KG",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_kg/kg4-5.rar": {
       "size_bytes": 13815932,
@@ -4063,7 +4427,8 @@
       "edition_year": 2017,
       "grade_id": 0,
       "grade_label": "KG",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     },
     "https://class.appedtech.com/school/YemenBooks2023/book_kg/kg5-6.rar": {
       "size_bytes": 20852274,
@@ -4074,7 +4439,8 @@
       "edition_year": 2017,
       "grade_id": 0,
       "grade_label": "KG",
-      "pdf_count": 1
+      "pdf_count": 1,
+      "content_type": "application/vnd.rar"
     }
   },
   "books_by_archive": {
