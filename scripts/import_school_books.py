@@ -23,6 +23,12 @@ import requests
 SOURCE_ROOT = "https://class.appedtech.com/school/"
 SOURCE_ROOT_HOST = "class.appedtech.com"
 RELEASE_TAG = "school-source-2014-2017"
+EXCLUDED_SOURCE_FILES = {
+    "YemenBooks2023/book_1/science_part1_1th-old.rar": "نسخة قديمة مستبدلة من الجزء الأول؛ احتُفظ بالنسخة الأحدث المعتمدة.",
+    "YemenBooks2023/book_1/science_1st.rar": "ملف مطابق تماماً للجزء الأول المعتمد من العلوم للصف الأول؛ مصدر مكرر للملف نفسه.",
+    "YemenBooks2023/book_9/arabic_part1_8th.rar": "ملف الصف الثامن مرفوع بالخطأ داخل مجلد الصف التاسع؛ النسخة الصحيحة محفوظة ضمن الصف الثامن.",
+    "YemenBooks2023/book_12/f11.rar": "محتوى الملف صفحة برنامج انطلق بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب.",
+}
 USER_AGENT = "TanweerBooksImporter/1.0 (+https://github.com/majd7772233-a11y/tanweer-books)"
 MAX_ARCHIVE_BYTES = 1024 * 1024 * 1024
 MAX_EXPANDED_BYTES = 2 * 1024 * 1024 * 1024
@@ -32,11 +38,14 @@ RETRY_COUNT = 4
 
 SUBJECTS = [
     ("english_work", "اللغة الإنجليزية (كتاب التدريبات)", "🇬🇧", "englishwork"),
-    ("biology_act", "الأنشطة والتجارب - الأحياء", "🧬", "biologyactivities"),
-    ("chemistry_act", "الأنشطة والتجارب - الكيمياء", "🧪", "chemistryactivities"),
-    ("physics_act", "الأنشطة والتجارب - الفيزياء", "⚡", "physicsactivities"),
+    ("english_handwriting", "الخط الإنجليزي", "✍️", "englishhandwriting"),
+    ("english_handwriting_work", "تدريبات الخط الإنجليزي", "✍️", "englishhandwritingwork"),
+    ("biology_act", "أنشطة وتجارب الأحياء", "🧪", "biologyactivities"),
+    ("chemistry_act", "أنشطة وتجارب الكيمياء", "🧪", "chemistryactivities"),
+    ("physics_act", "أنشطة وتجارب الفيزياء", "🧪", "physicsactivities"),
+    ("math_exercises", "تمارين الرياضيات", "📝", "mathexercises"),
     ("biology", "الأحياء", "🧬", "biology"),
-    ("chemistry", "الكيمياء", "🧪", "chemistry"),
+    ("chemistry", "الكيمياء", "⚗️", "chemistry"),
     ("physics", "الفيزياء", "⚡", "physics"),
     ("english", "اللغة الإنجليزية", "🇬🇧", "englishpupils"),
     ("arabic", "اللغة العربية", "📖", "arabic"),
@@ -49,18 +58,21 @@ SUBJECTS = [
     ("science", "العلوم", "🔬", "science"),
     ("computer", "الحاسوب وتقنية المعلومات", "💻", "computer"),
     ("reading", "القراءة والمطالعة", "📖", "reading"),
-    ("syntax", "النحو والصرف والقواعد", "📖", "syntax"),
-    ("literature", "الأدب والنصوص والبلاغة", "📖", "literature"),
+    ("syntax", "النحو والصرف", "📚", "syntax"),
+    ("literature", "الأدب والنصوص", "📚", "literature"),
     ("sirah", "السيرة النبوية", "🕌", "sirprophet"),
-    ("hadith", "الحديث الشريف", "🕌", "hadith"),
-    ("eman", "الإيمان والتربية الإيمانية", "✨", "eman"),
+    ("hadith", "الحديث والفقه", "🕌", "hadith"),
+    ("eman", "التربية الإيمانية", "✨", "eman"),
     ("yemen_society", "المجتمع اليمني", "🇾🇪", "ymenisociety"),
     ("economics", "الاقتصاد", "📊", "economics"),
+    ("sociology", "علم الاجتماع", "👥", "sociology"),
     ("philosophy", "الفلسفة", "📚", "philosophy"),
-    ("logic", "المنطق", "📚", "logic"),
+    ("logic", "المنطق", "🧠", "logic"),
+    ("cartography", "مبادئ علم الخرائط", "🗺️", "cartography"),
+    ("psychology", "علم النفس", "🧠", "psychology"),
     ("social_studies", "الدراسات الاجتماعية", "🌍", "socialstudies"),
+    ("kindergarten", "رياض الأطفال", "🧸", "kindergarten"),
 ]
-
 def log(message: str) -> None:
     print(message, flush=True)
 
@@ -190,7 +202,7 @@ def source_context(source_url: str) -> dict:
         grade_token = parts[1] if len(parts) > 1 else "unknown"
         m = re.fullmatch(r"book_(\d+)", grade_token, re.I)
         grade_id = int(m.group(1)) if m else (0 if grade_token.lower() == "book_kg" else 0)
-        grade_label = "KG" if grade_token.lower() == "book_kg" else str(grade_id)
+        grade_label = "رياض الأطفال" if grade_token.lower() == "book_kg" else str(grade_id)
         track = None
     elif parts and parts[0] == "Student":
         edition_year = 2014
@@ -216,57 +228,136 @@ def source_context(source_url: str) -> dict:
         "source_path": rel,
     }
 
+def source_relative_path(source_url: str) -> str:
+    path = urlparse(source_url).path
+    return path.split("/school/", 1)[-1] if "/school/" in path else path.lstrip("/")
+
+
 def detect_subject(source_url: str, member_path: str) -> tuple[str, str, str, str]:
-    archive_stem = Path(urlparse(source_url).path).stem.lower()
-    member_stem = Path(member_path).stem.lower()
-    parent_context = "/".join(PurePosixPath(urlparse(source_url).path).parts[-4:-1]).lower()
-    haystack = " ".join([member_stem, archive_stem, parent_context]).replace("-", "").replace("_", "").replace(" ", "")
-    # The explicit workbook check must precede generic English.
-    for subject_id, subject_name, icon, token in SUBJECTS:
-        aliases = [token.replace("_", ""), subject_id.replace("_", "")]
-        if subject_id == "english_work":
-            aliases += ["englishwork", "workbook"]
-        elif subject_id == "english":
-            aliases += ["englishpubils", "englishpupils", "englishpupil", "pupilsbook"]
-        elif subject_id == "civics":
-            aliases += ["nationaleducation", "civics"]
-        elif subject_id == "geography":
-            aliases += ["geographic"]
-        elif subject_id == "math":
-            aliases += ["mathematics", "mathematic"]
-        elif subject_id == "quran":
-            aliases += ["holyquran"]
-        elif subject_id == "sirah":
-            aliases += ["sirprophet", "seerah", "sirah"]
-        elif subject_id == "yemen_society":
-            aliases += ["socialissues", "yemenisociety"]
-        if any(alias and alias in haystack for alias in aliases):
-            return subject_id, subject_name, icon, token
-    # Use the last meaningful source directory as a descriptive fallback.
+    context = source_context(source_url)
+    stem = Path(urlparse(source_url).path).stem.lower().strip()
+    compact = re.sub(r"[^a-z0-9]", "", stem)
+
+    # Match the archive itself before considering its parent directory. Some old
+    # Arabic/ folders contain separate Literature, Reading and Syntax books.
+    ordered = [
+        (r"^englishworkcrescenthandwriting", "english_handwriting_work"),
+        (r"^englishcrescenthandwriting", "english_handwriting"),
+        (r"^(neighborhoodsactivities|biologyactions|biologyactivities)", "biology_act"),
+        (r"^(chemistryactivities|chemistryactions)", "chemistry_act"),
+        (r"^(physicsactivities|physicsactions|physicalactions)", "physics_act"),
+        (r"^(exercisemathemat(ics|ic)|exercisemathe)", "math_exercises"),
+        (r"^principlescartography", "cartography"),
+        (r"^(principlesphilosophy|phylasophy|philosophy)", "philosophy"),
+        (r"^(principleseconomy|economic|economics)", "economics"),
+        (r"^psychology", "psychology"),
+        (r"^sociology", "sociology"),
+        (r"^logic", "logic"),
+        (r"^neighborhoods$", "biology"),
+        (r"^physical$", "physics"),
+        (r"^physics", "physics"),
+        (r"^biology", "biology"),
+        (r"^chemistry", "chemistry"),
+        (r"^(al_eiman|eman)", "eman"),
+        (r"^(al_sira|sirprophet)", "sirah"),
+        (r"^(al_hadith_fikh|hadith)", "hadith"),
+        (r"^english_work", "english_work"),
+        (r"^(english_pubils|english_pupils|english[12])", "english"),
+        (r"^arabic", "arabic"),
+        (r"^mathematics3$", "math_exercises" if context["grade_id"] >= 10 else "math"),
+        (r"^(mathematics|mathematic)", "math"),
+        (r"^(holy_quran|quran)", "quran"),
+        (r"^reading", "reading"),
+        (r"^(nahw|syntax)", "syntax"),
+        (r"^(nosos|texts|literature)", "literature"),
+        (r"^(social_studies|socialstudies|social_edu)", "social_studies"),
+        (r"^(geographic|geography)", "geography"),
+        (r"^history", "history"),
+        (r"^national_education", "civics"),
+        (r"^computer", "computer"),
+        (r"^islamic", "islamic"),
+        (r"^science", "science"),
+        (r"^(yemeni_society|ymenisociety)", "yemen_society"),
+    ]
+    subject_id = None
+    for pattern, candidate in ordered:
+        if re.match(pattern, stem, re.IGNORECASE) or re.match(pattern, compact, re.IGNORECASE):
+            subject_id = candidate
+            break
+
+    if context["grade_id"] == 0 and context["edition_year"] == 2017:
+        subject_id = "kindergarten"
+
+    if not subject_id:
+        # Parent-folder fallback is intentionally last: it must never override
+        # a more precise subject named by the archive itself.
+        parents = [re.sub(r"[^a-z0-9]", "", part.lower())
+                   for part in PurePosixPath(urlparse(source_url).path).parts[:-1]]
+        parent_map = {
+            "biology": "biology", "chemistry": "chemistry", "physics": "physics",
+            "computer": "computer", "english": "english", "islamic": "islamic",
+            "quran": "quran", "mathematics": "math", "arabic": "arabic",
+            "history": "history", "geographic": "geography",
+        }
+        for parent in reversed(parents):
+            if parent in parent_map:
+                subject_id = parent_map[parent]
+                break
+
+    definitions = {item[0]: item[1:] for item in SUBJECTS}
+    if subject_id in definitions:
+        subject_name, icon, token = definitions[subject_id]
+        return subject_id, subject_name, icon, token
+
     fallback = Path(urlparse(source_url).path).stem
     if fallback.lower().startswith("book_"):
         fallback = Path(member_path).stem
     return slug(fallback), f"كتاب {fallback.replace('_', ' ').replace('-', ' ')}", "📕", slug(fallback, 24)
 
-def detect_part(source_url: str, member_path: str, grade_id: int) -> int | None:
-    text = " ".join([
-        Path(urlparse(source_url).path).stem.lower(),
-        Path(member_path).stem.lower()
-    ])
-    patterns = [
-        r"(?:part|pt)[_\-\s]?([1-9])(?:\D|$)",
-        r"(?:^|[_\-\s])(?:volume|vol)[_\-\s]?([1-9])(?:\D|$)",
-    ]
-    for pattern in patterns:
-        m = re.search(pattern, text)
-        if m:
-            return int(m.group(1))
-    # A terminal 1/2 is a common old-source convention, but do not mistake a
-    # grade suffix such as math_7th for a part number.
-    m = re.search(r"(?:^|[_\-\s])([1-9])$", Path(member_path).stem.lower())
-    if m and int(m.group(1)) != grade_id:
-        return int(m.group(1))
+
+def detect_part(source_url: str, member_path: str, grade_id: int, subject_id: str | None = None) -> int | None:
+    stem = Path(urlparse(source_url).path).stem.lower().strip()
+    compact = re.sub(r"[^a-z0-9]", "", stem)
+
+    # These are independent companion books, not numbered volumes.
+    if subject_id in {"math_exercises", "english_handwriting", "english_handwriting_work"}:
+        return None
+    # EnglishPubils1/2/3 and EnglishWork1/2/3 denote the grade-level series,
+    # not Part 1/2/3 of the same grade's book.
+    if re.match(r"^english(pubils|pupils|work)[123]$", compact):
+        return None
+
+    explicit = re.search(r"(?:^|[_\-\s])part[_\-\s]?([1-9])(?:\D|$)", stem)
+    if explicit:
+        return int(explicit.group(1))
+
+    # Older directories used Mathematics1, Quran2, Reading1, etc.
+    # Preserve only actual numeric suffixes; Mathematics3 at secondary level
+    # was classified as the separate exercise book above.
+    if urlparse(source_url).path.startswith("/school/Student/"):
+        match = re.search(r"([1-9])$", compact)
+        if match:
+            return int(match.group(1))
     return None
+
+
+def detect_track(source_url: str, source_meta: dict, subject_id: str) -> str | None:
+    track = source_meta.get("track")
+    if source_meta.get("edition_year") != 2017 or int(source_meta.get("grade_id", 0)) < 11:
+        return track
+
+    filename = Path(urlparse(source_url).path).stem.lower()
+    if subject_id in {"geography", "history", "economics", "sociology", "psychology",
+                      "philosophy", "logic", "cartography"}:
+        return "literary"
+    if subject_id == "math" and "lit" in filename:
+        return "literary"
+    if subject_id == "math_exercises" and "lit" in filename:
+        return "literary"
+    if subject_id in {"biology", "biology_act", "chemistry", "chemistry_act", "physics",
+                      "physics_act", "computer", "math", "math_exercises"}:
+        return "scientific"
+    return track
 
 def validate_pdf(path: Path) -> tuple[int, str | None, str]:
     if not path.is_file() or path.stat().st_size < 100:
@@ -356,33 +447,44 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
     pages, metadata_title, cover_text = validate_pdf(member)
     digest = sha256_file(member)
     subject_id, subject_name, subject_icon, asset_subject = detect_subject(source_url, member.name)
-    part_number = detect_part(source_url, member.name, source_meta["grade_id"])
-    track = source_meta.get("track")
     grade_id = source_meta["grade_id"]
+    part_number = detect_part(source_url, member.name, grade_id, subject_id)
+    track = detect_track(source_url, source_meta, subject_id)
     grade_key = "kg" if grade_id == 0 else str(grade_id)
-    part_key = str(part_number or 0)
-    family_seed = f"{grade_key}|{track or 'general'}|{subject_id}|{part_key}"
-    family_id = "family-" + hashlib.sha1(family_seed.encode("utf-8")).hexdigest()[:16]
+    source_filename = Path(urlparse(source_url).path).name
+    age_range = None
+    if grade_id == 0:
+        match = re.search(r"kg([0-9])-([0-9])", source_filename.lower())
+        if match:
+            age_range = f"{match.group(1)}-{match.group(2)}"
+
+    family_track = track or "general"
+    family_suffix = f"-age-{age_range}" if age_range else ""
+    family_id = f"family-{grade_key}-{family_track}-{subject_id}-p{part_number or 0}{family_suffix}"
     member_rel = member.relative_to(temp_root).as_posix() if temp_root in member.parents else member.name
-    book_seed = "|".join([
-        source_meta["edition_id"], family_id, source_url, member_rel
-    ])
+    book_seed = "|".join([source_meta["edition_id"], family_id, source_url, member_rel])
     book_id = "book-" + hashlib.sha256(book_seed.encode("utf-8")).hexdigest()[:20]
-    part_label = f" — الجزء {part_number}" if part_number else ""
-    title = (metadata_title or "").strip()
-    if not title or len(title) < 3:
-        title = f"كتاب {subject_name}{part_label}"
-    title = re.sub(r"\s+", " ", title).strip()[:180]
-    asset_name = None  # Assigned once all hashes are collected.
+
+    if subject_id == "kindergarten":
+        title = f"رياض الأطفال — الفئة العمرية {age_range} سنوات" if age_range else "رياض الأطفال"
+    elif subject_id == "math_exercises":
+        title = "تمارين الرياضيات"
+    elif subject_id in {"biology_act", "chemistry_act", "physics_act"}:
+        title = subject_name
+    elif part_number:
+        title = f"كتاب {subject_name} — الجزء {part_number}"
+    else:
+        title = f"كتاب {subject_name}"
+
     return {
         "id": book_id,
         "book_family_id": family_id,
         "edition_id": source_meta["edition_id"],
         "edition_year": source_meta["edition_year"],
-        "edition": f"الطبعة {source_meta['edition_year']}",
+        "edition": f"نسخة الغلاف {source_meta['edition_year']}",
         "grade_id": grade_id,
         "grade_key": grade_key,
-        "grade_label": source_meta["grade_label"],
+        "grade_label": "رياض الأطفال" if grade_id == 0 else source_meta["grade_label"],
         "track": track,
         "subject_id": subject_id,
         "subject_name": subject_name,
@@ -391,6 +493,9 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
         "title": title,
         "part_number": part_number,
         "source_url": source_url,
+        "source_path": source_meta["source_path"],
+        "source_directory": "/".join(source_meta["source_path"].split("/")[:-1]),
+        "source_filename": source_filename,
         "source_archive": archive_name,
         "archive_member": member_rel,
         "sha256": digest,
@@ -399,8 +504,12 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
         "page_count": pages,
         "pdf_metadata_title": metadata_title,
         "cover_text_preview": cover_text[:500],
-        "needs_review": subject_id not in {s[0] for s in SUBJECTS},
-        "asset_name": asset_name,
+        "needs_review": subject_id not in {item[0] for item in SUBJECTS},
+        "curriculum_id": "yemen-national-curriculum",
+        "curriculum_name": "المنهج اليمني",
+        "print_year": source_meta["edition_year"],
+        **({"age_range_years": age_range} if age_range else {}),
+        "asset_name": None,
         "download_url": "",
     }
 
@@ -540,13 +649,11 @@ def upload_missing_assets(owner: str, repo: str, books: list[dict], pdf_store: P
     return release
 
 def legacy_catalog(books: list[dict]) -> list[dict]:
-    # Existing Android code derives the Room primary key from grade + subject + part,
-    # ignoring the catalogue item's own id and edition. Keep this file compatible:
-    # one newest/default edition per current legacy key. catalog.v2.json retains every
-    # grade, KG, edition, stream and PDF independently for the edition-aware app update.
+    # Retain a compatible one-record-per-grade/track/subject/part view.
     grouped = defaultdict(list)
     for book in books:
-        key = (book["grade_id"], book["subject_id"], book["part_number"] or 0)
+        key = (book["grade_id"], book.get("track") or "general",
+               book["subject_id"], book["part_number"] or 0)
         grouped[key].append(book)
     selected = []
     for key, candidates in grouped.items():
@@ -554,14 +661,17 @@ def legacy_catalog(books: list[dict]) -> list[dict]:
         selected.append(candidates[0])
     output = []
     for book in selected:
+        track = book.get("track")
+        track_token = slug(track or "general", 20)
         output.append({
-            "id": f"book_{book['grade_id']}_{book['subject_id']}_{book['part_number'] or 0}",
+            "id": f"book_{book['grade_id']}_{track_token}_{book['subject_id']}_{book['part_number'] or 0}",
             "grade_id": book["grade_id"],
             "subject_id": book["subject_id"],
             "subject_name": book["subject_name"],
             "subject_icon": book["subject_icon"],
             "title": book["title"],
             "edition": book["edition"],
+            "track": track,
             "part_number": book["part_number"],
             "asset_name": book["asset_name"],
             "size_bytes": book["size_bytes"],
@@ -569,7 +679,7 @@ def legacy_catalog(books: list[dict]) -> list[dict]:
             "download_url": book["download_url"],
             "updated_at": book.get("source_last_modified"),
         })
-    output.sort(key=lambda b: (b["grade_id"], b["subject_id"], b["part_number"] or 0))
+    output.sort(key=lambda b: (b["grade_id"], b.get("track") or "", b["subject_id"], b["part_number"] or 0))
     return output
 
 def main() -> int:
@@ -586,6 +696,9 @@ def main() -> int:
 
     manifest_path = Path("source-manifest.json")
     previous = json.loads(manifest_path.read_text("utf-8")) if manifest_path.exists() else {}
+    if int(previous.get("schema_version", 0) or 0) < 3:
+        log("Source manifest schema is older than 3; rebuilding normalized per-archive records.")
+        previous = {}
     old_archives = previous.get("archives", {})
     old_books_by_url = previous.get("books_by_archive", {})
     pdf_store = Path("build/pdfs")
@@ -598,6 +711,7 @@ def main() -> int:
     books_by_archive = dict(old_books_by_url)
     processed = 0
     skipped = 0
+    excluded_count = 0
     with tempfile.TemporaryDirectory(prefix="tanweer-books-") as work:
         work_root = Path(work)
         for index, source_url in enumerate(source_files, 1):
@@ -610,8 +724,17 @@ def main() -> int:
                 remote = {}
             old_meta = old_archives.get(source_url, {})
             old_books = old_books_by_url.get(source_url, [])
-            existing_asset_names = set()
-            # An unchanged source is skipped only if its old release assets are already present.
+            source_path = source_relative_path(source_url)
+            if source_path in EXCLUDED_SOURCE_FILES:
+                archives[source_url] = {
+                    **old_meta, **remote, "source_url": source_url,
+                    "excluded": True, "exclusion_reason": EXCLUDED_SOURCE_FILES[source_path],
+                }
+                books_by_archive[source_url] = []
+                excluded_count += 1
+                log("Excluded non-catalogue or superseded source: " + source_path)
+                continue
+            # An unchanged source is skipped only if its normalized catalogue records are cached.
             if old_meta and not args.full_refresh and remote:
                 same = (
                     remote.get("size_bytes") == old_meta.get("size_bytes")
@@ -685,7 +808,8 @@ def main() -> int:
         "total_books": len(default_books),
         "books": default_books,
         "source": "class.appedtech.com/school/",
-        "default_edition_policy": "latest available per grade/subject/part",
+        "curriculum_id": "yemen-national-curriculum",
+        "default_edition_policy": "latest print/cover file per grade/track/subject/part",
         "full_edition_catalog": "catalog.v2.json",
         "release_tag": RELEASE_TAG,
     }
@@ -697,19 +821,38 @@ def main() -> int:
             "old_edition": {"id": "yemen-curriculum-2014", "year": 2014, "path": "Student/"},
             "new_edition": {"id": "yemen-curriculum-2017", "year": 2017, "path": "YemenBooks2023/"},
             "fallback": {"release_tag": "books-v1", "visible_in_library": False},
+            "curriculum_relationship": "same_yemeni_curriculum_print_or_cover_variants",
+        },
+        "curriculum": {
+            "id": "yemen-national-curriculum",
+            "name": "المنهج اليمني",
+            "description_ar": "نسختا 2014 و2017 تتبعان المنهج اليمني نفسه. سنة الملف تميّز نسخة الطباعة/الغلاف ومصدر الملف، ولا تعني منهجاً دراسياً مختلفاً؛ الاختلاف في الغلاف والتنسيق غالباً، وقد يختلف ترقيم الصفحات. اعرض النسختين تحت الكتاب وعائلته نفسها، ولا تصفهما كمنهجين منفصلين.",
+            "edition_display_policy": "same_curriculum_cover_or_print_variant",
         },
         "total_books": len(all_books),
         "editions": [
-            {"id": "yemen-curriculum-2014", "year": 2014, "label": "الطبعة 2014"},
-            {"id": "yemen-curriculum-2017", "year": 2017, "label": "الطبعة 2017"},
+            {"id": "yemen-curriculum-2017", "year": 2017, "label": "نسخة الغلاف 2017", "curriculum_id": "yemen-national-curriculum", "is_default": True},
+            {"id": "yemen-curriculum-2014", "year": 2014, "label": "نسخة الغلاف 2014", "curriculum_id": "yemen-national-curriculum", "is_default": False},
         ],
+        "excluded_source_records": [
+            {"source_path": path, "reason": reason}
+            for path, reason in EXCLUDED_SOURCE_FILES.items()
+        ],
+        "catalog_notes": {
+            "family_identity": "grade + track + subject + part; same family spans the 2014 and 2017 print files when applicable.",
+            "part_policy": "Numbered part 1/2 files are volumes of one subject, not separate subjects or alternate editions. Activity books, exercise books and handwriting workbooks have separate subject identities.",
+            "edition_policy": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
+            "default_policy": "Prefer the 2017 print file when a matching family and part exist; do not merge different parts.",
+        },
         "books": all_books,
     }
     Path("catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", "utf-8")
     Path("catalog.v2.json").write_text(json.dumps(catalog_v2, ensure_ascii=False, indent=2) + "\n", "utf-8")
     new_manifest = {
-        "schema_version": 2,
+        "schema_version": 3,
         "source_root": SOURCE_ROOT,
+        "curriculum_id": "yemen-national-curriculum",
+        "excluded_source_files": EXCLUDED_SOURCE_FILES,
         "release_tag": RELEASE_TAG,
         "updated_at": catalog["generated_at"],
         "directories_visited": sorted(visited_dirs),
@@ -731,7 +874,10 @@ def main() -> int:
         "release_tag": RELEASE_TAG,
         "release_url": release.get("url"),
         "fallback_release_untouched": "books-v1",
-        "legacy_catalog_limitation": "Android currently keys books by grade+subject+part; catalog.v2.json preserves all editions until the app migration supports edition_id.",
+        "excluded_source_count": excluded_count,
+        "family_count": len({b["book_family_id"] for b in all_books}),
+        "curriculum_model": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
+        "excluded_sources": [{"source_path": path, "reason": reason} for path, reason in EXCLUDED_SOURCE_FILES.items()],
     }
     Path("import-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", "utf-8")
     log(json.dumps(report, ensure_ascii=False, indent=2))
