@@ -600,7 +600,7 @@ def upload_missing_assets(owner: str, repo: str, books: list[dict], pdf_store: P
         # Filename remains compatible with Tanweer's legacy release parser:
         # subject-grade-part-hash.pdf
         subject_token = book.get("asset_subject_token") or book["subject_id"]
-        asset_name = f"{subject_token}-{book['grade_id']}-{book['part_number'] or 0}-{token}.pdf"
+        asset_name = book.get("asset_name") or f"{subject_token}-{book['grade_id']}-{book['part_number'] or 0}-{token}.pdf"
         book["asset_name"] = asset_name
         hash_to_asset[digest] = asset_name
         if asset_name in existing:
@@ -649,11 +649,13 @@ def upload_missing_assets(owner: str, repo: str, books: list[dict], pdf_store: P
     return release
 
 def legacy_catalog(books: list[dict]) -> list[dict]:
-    # Retain a compatible one-record-per-grade/track/subject/part view.
+    # Existing Android code derives the Room primary key from grade + subject + part,
+    # ignoring the catalogue item's own id and edition. Keep this file compatible:
+    # one newest/default edition per current legacy key. catalog.v2.json retains every
+    # grade, KG, edition, stream and PDF independently for the edition-aware app update.
     grouped = defaultdict(list)
     for book in books:
-        key = (book["grade_id"], book.get("track") or "general",
-               book["subject_id"], book["part_number"] or 0)
+        key = (book["grade_id"], book["subject_id"], book["part_number"] or 0)
         grouped[key].append(book)
     selected = []
     for key, candidates in grouped.items():
@@ -661,17 +663,14 @@ def legacy_catalog(books: list[dict]) -> list[dict]:
         selected.append(candidates[0])
     output = []
     for book in selected:
-        track = book.get("track")
-        track_token = slug(track or "general", 20)
         output.append({
-            "id": f"book_{book['grade_id']}_{track_token}_{book['subject_id']}_{book['part_number'] or 0}",
+            "id": f"book_{book['grade_id']}_{book['subject_id']}_{book['part_number'] or 0}",
             "grade_id": book["grade_id"],
             "subject_id": book["subject_id"],
             "subject_name": book["subject_name"],
             "subject_icon": book["subject_icon"],
             "title": book["title"],
             "edition": book["edition"],
-            "track": track,
             "part_number": book["part_number"],
             "asset_name": book["asset_name"],
             "size_bytes": book["size_bytes"],
@@ -679,7 +678,7 @@ def legacy_catalog(books: list[dict]) -> list[dict]:
             "download_url": book["download_url"],
             "updated_at": book.get("source_last_modified"),
         })
-    output.sort(key=lambda b: (b["grade_id"], b.get("track") or "", b["subject_id"], b["part_number"] or 0))
+    output.sort(key=lambda b: (b["grade_id"], b["subject_id"], b["part_number"] or 0))
     return output
 
 def main() -> int:
@@ -765,9 +764,19 @@ def main() -> int:
             if not pdfs:
                 raise RuntimeError("Archive has no PDF files; refusing to silently omit it: " + source_url)
             new_books = []
+            old_by_member = {book.get("archive_member"): book for book in old_books}
             for pdf in pdfs:
                 record = make_book(source_url, source_meta, pdf, local_source.name, extracted_root)
                 record["source_last_modified"] = source_download.get("last_modified")
+                previous_book = old_by_member.get(record["archive_member"])
+                if previous_book:
+                    # Keep the edition-scoped ID and the historical release token.
+                    record["id"] = previous_book.get("id", record["id"])
+                    record["asset_subject_token"] = previous_book.get("asset_subject_token", record["asset_subject_token"])
+                    if (previous_book.get("sha256") == record["sha256"]
+                            and previous_book.get("part_number") == record["part_number"]):
+                        record["asset_name"] = previous_book.get("asset_name")
+                        record["download_url"] = previous_book.get("download_url", "")
                 target = pdf_store / (record["sha256"] + ".pdf")
                 if not target.exists():
                     shutil.copy2(pdf, target)
@@ -794,7 +803,8 @@ def main() -> int:
     for book in all_books:
         unique_books[book["id"]] = book
     all_books = sorted(unique_books.values(), key=lambda b: (
-        b["edition_year"], b["grade_id"], b["subject_id"], b["part_number"] or 0, b["id"]
+        b["grade_id"], b["subject_name"], b.get("track") or "",
+        b["subject_id"], b["part_number"] or 0, -b["edition_year"], b["id"]
     ))
     release = upload_missing_assets(args.owner, args.repo, all_books, pdf_store)
     for book in all_books:
@@ -834,10 +844,10 @@ def main() -> int:
             {"id": "yemen-curriculum-2017", "year": 2017, "label": "نسخة الغلاف 2017", "curriculum_id": "yemen-national-curriculum", "is_default": True},
             {"id": "yemen-curriculum-2014", "year": 2014, "label": "نسخة الغلاف 2014", "curriculum_id": "yemen-national-curriculum", "is_default": False},
         ],
-        "excluded_source_records": [
+        "excluded_source_records": previous.get("excluded_source_records", [
             {"source_path": path, "reason": reason}
             for path, reason in EXCLUDED_SOURCE_FILES.items()
-        ],
+        ]),
         "catalog_notes": {
             "family_identity": "grade + track + subject + part; same family spans the 2014 and 2017 print files when applicable.",
             "part_policy": "Numbered part 1/2 files are volumes of one subject, not separate subjects or alternate editions. Activity books, exercise books and handwriting workbooks have separate subject identities.",
@@ -860,6 +870,10 @@ def main() -> int:
         "books_by_archive": books_by_archive,
         "total_book_records": len(all_books),
         "total_unique_pdf_hashes": len({b["sha256"] for b in all_books}),
+        "excluded_source_records": previous.get("excluded_source_records", [
+            {"source_path": path, "reason": reason}
+            for path, reason in EXCLUDED_SOURCE_FILES.items()
+        ]),
     }
     manifest_path.write_text(json.dumps(new_manifest, ensure_ascii=False, indent=2) + "\n", "utf-8")
     report = {
@@ -871,6 +885,8 @@ def main() -> int:
         "full_books_v2_count": len(all_books),
         "legacy_catalog_count": len(default_books),
         "unique_pdf_assets": len({b["sha256"] for b in all_books}),
+        "release_asset_count": len(release.get("assets", [])),
+        "release_unlinked_assets": max(0, len(release.get("assets", [])) - len({b["asset_name"] for b in all_books})),
         "release_tag": RELEASE_TAG,
         "release_url": release.get("url"),
         "fallback_release_untouched": "books-v1",
