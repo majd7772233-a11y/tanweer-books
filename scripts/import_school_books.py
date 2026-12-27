@@ -29,6 +29,29 @@ EXCLUDED_SOURCE_FILES = {
     "YemenBooks2023/book_9/arabic_part1_8th.rar": "ملف الصف الثامن مرفوع بالخطأ داخل مجلد الصف التاسع؛ النسخة الصحيحة محفوظة ضمن الصف الثامن.",
     "YemenBooks2023/book_12/f11.rar": "محتوى الملف صفحة برنامج انطلق بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب.",
 }
+SOURCE_ANOMALIES = [
+    {
+        "source_path": "YemenBooks2023/book_7/science_7th.rar",
+        "grade": 7,
+        "subject": "science",
+        "treatment": "inferred_part_1",
+        "reason": "يوجد science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ اعتمد هذا الملف كجزء أول مع إبقاء اسم المصدر الأصلي.",
+    },
+    {
+        "source_path": "YemenBooks2023/book_3/science_3rd.rar",
+        "grade": 3,
+        "subject": "science",
+        "treatment": "combined_full_copy",
+        "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة مجمعة كاملة، وليست جزءاً ثالثاً.",
+    },
+    {
+        "source_path": "YemenBooks2023/book_2/science_2nd.rar",
+        "grade": 2,
+        "subject": "science",
+        "treatment": "unsegmented_complete_with_part_1_only",
+        "reason": "المصدر يحتوي ملفاً كاملاً غير مرقم وملف part1، ولا يظهر ملف part2؛ لم يُفترض وجود جزء ثانٍ غير موجود.",
+    },
+]
 USER_AGENT = "TanweerBooksImporter/1.0 (+https://github.com/majd7772233-a11y/tanweer-books)"
 MAX_ARCHIVE_BYTES = 1024 * 1024 * 1024
 MAX_EXPANDED_BYTES = 2 * 1024 * 1024 * 1024
@@ -318,6 +341,9 @@ def detect_subject(source_url: str, member_path: str) -> tuple[str, str, str, st
 def detect_part(source_url: str, member_path: str, grade_id: int, subject_id: str | None = None) -> int | None:
     stem = Path(urlparse(source_url).path).stem.lower().strip()
     compact = re.sub(r"[^a-z0-9]", "", stem)
+    rel = source_relative_path(source_url).lower()
+    if rel == "yemenbooks2023/book_7/science_7th.rar":
+        return 1
 
     # These are independent companion books, not numbered volumes.
     if subject_id in {"math_exercises", "english_handwriting", "english_handwriting_work"}:
@@ -465,12 +491,31 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
     book_seed = "|".join([source_meta["edition_id"], family_id, source_url, member_rel])
     book_id = "book-" + hashlib.sha256(book_seed.encode("utf-8")).hexdigest()[:20]
 
+    source_rel = source_relative_path(source_url)
+    volume_kind = "part" if part_number else "single_file"
+    source_note = None
+    contains_parts = None
+    if source_rel == "YemenBooks2023/book_3/science_3rd.rar":
+        volume_kind = "combined_full_copy"
+        contains_parts = [1, 2]
+        source_note = "النسخة ذات 308 صفحات تقابل مجموع science_part1_3th (162) وscience_part2_3th (146)؛ هذه نسخة مجمعة لا جزء ثالث."
+    elif source_rel == "YemenBooks2023/book_2/science_2nd.rar":
+        volume_kind = "unsegmented_complete"
+        source_note = "المصدر يحتوي هذا الملف الكامل وscience_part1_2th فقط، ولا يسرد science_part2_2th."
+    elif source_rel == "YemenBooks2023/book_7/science_7th.rar":
+        volume_kind = "part"
+        source_note = "اعتمد كجزء أول لأن فهرس الصف يسرد science_part2_7th ولا يسرد part1 آخر."
+
     if subject_id == "kindergarten":
         title = f"رياض الأطفال — الفئة العمرية {age_range} سنوات" if age_range else "رياض الأطفال"
     elif subject_id == "math_exercises":
         title = "تمارين الرياضيات"
     elif subject_id in {"biology_act", "chemistry_act", "physics_act"}:
         title = subject_name
+    elif source_rel == "YemenBooks2023/book_3/science_3rd.rar":
+        title = "كتاب العلوم — نسخة مجمّعة (الجزءان 1 و2)"
+    elif source_rel == "YemenBooks2023/book_2/science_2nd.rar":
+        title = "كتاب العلوم — ملف كامل غير مقسّم"
     elif part_number:
         title = f"كتاب {subject_name} — الجزء {part_number}"
     else:
@@ -497,6 +542,10 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
         "source_directory": "/".join(source_meta["source_path"].split("/")[:-1]),
         "source_filename": source_filename,
         "source_archive": archive_name,
+        "volume_kind": volume_kind,
+        **({"contains_parts": contains_parts} if contains_parts else {}),
+        **({"source_note": source_note} if source_note else {}),
+        **({"part_detection_note": source_note} if source_rel == "YemenBooks2023/book_7/science_7th.rar" else {}),
         "archive_member": member_rel,
         "sha256": digest,
         "size_bytes": member.stat().st_size,
@@ -848,9 +897,10 @@ def main() -> int:
             {"source_path": path, "reason": reason}
             for path, reason in EXCLUDED_SOURCE_FILES.items()
         ]),
+        "source_anomalies": SOURCE_ANOMALIES,
         "catalog_notes": {
             "family_identity": "grade + track + subject + part; same family spans the 2014 and 2017 print files when applicable.",
-            "part_policy": "Numbered part 1/2 files are volumes of one subject, not separate subjects or alternate editions. Activity books, exercise books and handwriting workbooks have separate subject identities.",
+            "part_policy": "Numbered part 1/2 files are volumes of one subject, not separate subjects or alternate editions. Activity books, exercise books and handwriting workbooks have separate subject identities. Source exceptions are recorded in source_anomalies; a combined PDF is not a third part.",
             "edition_policy": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
             "default_policy": "Prefer the 2017 print file when a matching family and part exist; do not merge different parts.",
         },
@@ -874,6 +924,7 @@ def main() -> int:
             {"source_path": path, "reason": reason}
             for path, reason in EXCLUDED_SOURCE_FILES.items()
         ]),
+        "source_anomalies": SOURCE_ANOMALIES,
     }
     manifest_path.write_text(json.dumps(new_manifest, ensure_ascii=False, indent=2) + "\n", "utf-8")
     report = {
@@ -894,6 +945,8 @@ def main() -> int:
         "family_count": len({b["book_family_id"] for b in all_books}),
         "curriculum_model": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
         "excluded_sources": [{"source_path": path, "reason": reason} for path, reason in EXCLUDED_SOURCE_FILES.items()],
+        "source_anomaly_count": len(SOURCE_ANOMALIES),
+        "source_anomalies": SOURCE_ANOMALIES,
     }
     Path("import-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", "utf-8")
     log(json.dumps(report, ensure_ascii=False, indent=2))
