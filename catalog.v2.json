@@ -98,7 +98,7 @@
   ],
   "catalog_notes": {
     "family_identity": "grade + track + subject + part; same family spans the 2014 and 2017 print files when applicable.",
-    "part_policy": "Numbered part 1/2 files are volumes of one subject, not separate subjects or alternate editions. Activity books, exercise books and handwriting workbooks have separate subject identities.",
+    "part_policy": "Numbered part 1/2 files are volumes of one subject, not separate subjects or alternate editions. Activity books, exercise books and handwriting workbooks have separate subject identities. Source exceptions are recorded under source_anomalies; a single combined PDF is not relabelled as part 1/2/3.",
     "edition_policy": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
     "default_policy": "Prefer the 2017 print file when a matching family and part exist; do not merge different parts."
   },
@@ -728,7 +728,7 @@
       "subject_name": "العلوم",
       "subject_icon": "🔬",
       "asset_subject_token": "science",
-      "title": "كتاب العلوم",
+      "title": "كتاب العلوم — ملف كامل غير مقسّم",
       "part_number": null,
       "source_url": "https://class.appedtech.com/school/YemenBooks2023/book_2/science_2nd.rar",
       "source_archive": "source-274.rar",
@@ -750,7 +750,9 @@
       "print_year": 2017,
       "source_path": "YemenBooks2023/book_2/science_2nd.rar",
       "source_directory": "YemenBooks2023/book_2",
-      "source_filename": "science_2nd"
+      "source_filename": "science_2nd",
+      "volume_kind": "unsegmented_complete",
+      "source_note": "فهرس المصدر يوفر science_2nd.rar وscience_part1_2th.rar فقط، ولا يظهر فيه ملف science_part2_2th.rar؛ أبقينا الملف الكامل والجزء الأول كما وردا ولم نخترع جزءاً ثانياً."
     },
     {
       "id": "book-8bd616a4346d6af4d44b",
@@ -1374,7 +1376,7 @@
       "subject_name": "العلوم",
       "subject_icon": "🔬",
       "asset_subject_token": "science",
-      "title": "كتاب العلوم",
+      "title": "كتاب العلوم — نسخة مجمّعة (الجزءان 1 و2)",
       "part_number": null,
       "source_url": "https://class.appedtech.com/school/YemenBooks2023/book_3/science_3rd.rar",
       "source_archive": "source-282.rar",
@@ -1396,7 +1398,13 @@
       "print_year": 2017,
       "source_path": "YemenBooks2023/book_3/science_3rd.rar",
       "source_directory": "YemenBooks2023/book_3",
-      "source_filename": "science_3rd"
+      "source_filename": "science_3rd",
+      "volume_kind": "combined_full_copy",
+      "contains_parts": [
+        1,
+        2
+      ],
+      "source_note": "فهرس المصدر يوفر أيضاً science_part1_3th.rar وscience_part2_3th.rar؛ عدد صفحات النسخة الكاملة 308 يساوي مجموع الجزأين 162 + 146، لذلك توصف كنسخة PDF مجمّعة لا كجزء ثالث."
     },
     {
       "id": "book-ad1c48d02d9c52bd920c",
@@ -4706,7 +4714,7 @@
     },
     {
       "id": "book-33e55b8fc79463f3527a",
-      "book_family_id": "family-7-general-science-p0",
+      "book_family_id": "family-7-general-science-p1",
       "edition_id": "yemen-curriculum-2017",
       "edition_year": 2017,
       "edition": "نسخة الغلاف 2017",
@@ -4718,8 +4726,8 @@
       "subject_name": "العلوم",
       "subject_icon": "🔬",
       "asset_subject_token": "science",
-      "title": "كتاب العلوم",
-      "part_number": null,
+      "title": "كتاب العلوم — الجزء 1",
+      "part_number": 1,
       "source_url": "https://class.appedtech.com/school/YemenBooks2023/book_7/science_7th.rar",
       "source_archive": "source-330.rar",
       "archive_member": "science_7th.pdf",
@@ -4740,7 +4748,9 @@
       "print_year": 2017,
       "source_path": "YemenBooks2023/book_7/science_7th.rar",
       "source_directory": "YemenBooks2023/book_7",
-      "source_filename": "science_7th"
+      "source_filename": "science_7th",
+      "volume_kind": "part",
+      "part_detection_note": "اسم الأرشيف الأصلي science_7th لا يتضمن part1، لكن فهرس الصف نفسه يحتوي science_part2_7th.rar ولا يحتوي ملف part1 آخر؛ لذلك عومل هذا الملف بوصفه الجزء الأول مع حفظ اسم المصدر الأصلي."
     },
     {
       "id": "book-115c0a34b9041eba3d99",
@@ -13861,6 +13871,29 @@
       "source_path": "Student/Secondary/12/Literary/Principlescartography.rar",
       "source_directory": "Student/Secondary/12/Literary",
       "source_filename": "Principlescartography"
+    }
+  ],
+  "source_anomalies": [
+    {
+      "source_path": "YemenBooks2023/book_7/science_7th.rar",
+      "grade": 7,
+      "subject": "science",
+      "treatment": "inferred_part_1",
+      "reason": "يوجد ملف science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ جرى اعتماد ملف science_7th كجزء أول مع إبقاء اسم المصدر الأصلي."
+    },
+    {
+      "source_path": "YemenBooks2023/book_3/science_3rd.rar",
+      "grade": 3,
+      "subject": "science",
+      "treatment": "combined_full_copy",
+      "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة كاملة مجمعة، وليست جزءاً ثالثاً."
+    },
+    {
+      "source_path": "YemenBooks2023/book_2/science_2nd.rar",
+      "grade": 2,
+      "subject": "science",
+      "treatment": "unsegmented_complete_with_part_1_only",
+      "reason": "المصدر يحتوي ملفاً كاملاً غير مرقم وملف part1، ولا يظهر ملف part2؛ لم يُفترض وجود جزء ثانٍ غير موجود."
     }
   ]
 }
