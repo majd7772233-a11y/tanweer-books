@@ -15,7 +15,7 @@ import time
 from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
-from urllib.parse import quote, urljoin, urlparse
+from urllib.parse import quote, unquote, urljoin, urlparse
 
 import fitz
 import requests
@@ -217,7 +217,7 @@ def slug(value: str, limit: int = 48) -> str:
     return value[:limit].strip("-") or "unknown"
 
 def source_context(source_url: str) -> dict:
-    path = urlparse(source_url).path
+    path = unquote(urlparse(source_url).path)
     rel = path.split("/school/", 1)[-1]
     parts = [p for p in rel.split("/") if p]
     if parts and parts[0] == "YemenBooks2023":
@@ -252,13 +252,13 @@ def source_context(source_url: str) -> dict:
     }
 
 def source_relative_path(source_url: str) -> str:
-    path = urlparse(source_url).path
+    path = unquote(urlparse(source_url).path)
     return path.split("/school/", 1)[-1] if "/school/" in path else path.lstrip("/")
 
 
 def detect_subject(source_url: str, member_path: str) -> tuple[str, str, str, str]:
     context = source_context(source_url)
-    stem = Path(urlparse(source_url).path).stem.lower().strip()
+    stem = Path(unquote(urlparse(source_url).path)).stem.lower().strip()
     compact = re.sub(r"[^a-z0-9]", "", stem)
 
     # Match the archive itself before considering its parent directory. Some old
@@ -372,7 +372,7 @@ def detect_track(source_url: str, source_meta: dict, subject_id: str) -> str | N
     if source_meta.get("edition_year") != 2017 or int(source_meta.get("grade_id", 0)) < 11:
         return track
 
-    filename = Path(urlparse(source_url).path).stem.lower()
+    filename = Path(unquote(urlparse(source_url).path)).stem.lower()
     if subject_id in {"geography", "history", "economics", "sociology", "psychology",
                       "philosophy", "logic", "cartography"}:
         return "literary"
@@ -477,7 +477,7 @@ def make_book(source_url: str, source_meta: dict, member: Path, archive_name: st
     part_number = detect_part(source_url, member.name, grade_id, subject_id)
     track = detect_track(source_url, source_meta, subject_id)
     grade_key = "kg" if grade_id == 0 else str(grade_id)
-    source_filename = Path(urlparse(source_url).path).name
+    source_filename = Path(unquote(urlparse(source_url).path)).name
     age_range = None
     if grade_id == 0:
         match = re.search(r"kg([0-9])-([0-9])", source_filename.lower())
