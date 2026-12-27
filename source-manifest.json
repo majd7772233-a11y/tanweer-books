@@ -18940,5 +18940,59 @@
     "YemenBooks2023/book_1/science_part1_1th-old.rar": "نسخة قديمة مستبدلة من الجزء الأول؛ احتُفظ بالنسخة الأحدث المعتمدة.",
     "YemenBooks2023/book_9/arabic_part1_8th.rar": "ملف الصف الثامن مرفوع بالخطأ داخل مجلد الصف التاسع؛ النسخة الصحيحة محفوظة ضمن الصف الثامن.",
     "YemenBooks2023/book_12/f11.rar": "محتوى الملف صفحة برنامج «انطلق» بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب."
-  }
+  },
+  "excluded_source_records": [
+    {
+      "id": "book-cee05c12ee9acae287f4",
+      "grade_id": 1,
+      "grade_label": "1",
+      "edition_id": "yemen-curriculum-2017",
+      "subject_id": "science",
+      "source_path": "YemenBooks2023/book_1/science_1st.rar",
+      "archive_member": "science_1st.pdf",
+      "asset_name": "science-1-0-8b0b390b5c008291.pdf",
+      "sha256": "8b0b390b5c008291888d68835c426301fe24d58e8478a706bf4937d4d33ae249",
+      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/science-1-0-8b0b390b5c008291.pdf",
+      "reason": "ملف مطابق تماماً للجزء الأول المعتمد من العلوم للصف الأول؛ مصدر مكرر للملف نفسه."
+    },
+    {
+      "id": "book-c0a3b2054e7e6e784d96",
+      "grade_id": 1,
+      "grade_label": "1",
+      "edition_id": "yemen-curriculum-2017",
+      "subject_id": "science",
+      "source_path": "YemenBooks2023/book_1/science_part1_1th-old.rar",
+      "archive_member": "science_part1_1th.pdf",
+      "asset_name": "science-1-1-90a2a4d1233951a6.pdf",
+      "sha256": "90a2a4d1233951a6076af81f8d30d750973f5f564b61788b3aeb02c5331d2eee",
+      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/science-1-1-90a2a4d1233951a6.pdf",
+      "reason": "نسخة قديمة مستبدلة من الجزء الأول؛ احتُفظ بالنسخة الأحدث المعتمدة."
+    },
+    {
+      "id": "book-60ad8362c373b1feefbd",
+      "grade_id": 9,
+      "grade_label": "9",
+      "edition_id": "yemen-curriculum-2017",
+      "subject_id": "arabic",
+      "source_path": "YemenBooks2023/book_9/arabic_part1_8th.rar",
+      "archive_member": "arabic_part1_8th.pdf",
+      "asset_name": "arabic-8-1-94dff545046e8f82.pdf",
+      "sha256": "94dff545046e8f82d9874d80c17fe7e70f1626684682650ce6ddc3d0a258ba8e",
+      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/arabic-8-1-94dff545046e8f82.pdf",
+      "reason": "ملف الصف الثامن مرفوع بالخطأ داخل مجلد الصف التاسع؛ النسخة الصحيحة محفوظة ضمن الصف الثامن."
+    },
+    {
+      "id": "book-bcf9a82ad155861f7ab5",
+      "grade_id": 12,
+      "grade_label": "12",
+      "edition_id": "yemen-curriculum-2017",
+      "subject_id": "f11",
+      "source_path": "YemenBooks2023/book_12/f11.rar",
+      "archive_member": "f11.pdf",
+      "asset_name": "f11-12-0-0f60244ccb46ae04.pdf",
+      "sha256": "0f60244ccb46ae045ea8acce70972d57a4fab8f7b99e508f01efee3a2503e9d0",
+      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/f11-12-0-0f60244ccb46ae04.pdf",
+      "reason": "محتوى الملف صفحة برنامج «انطلق» بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب."
+    }
+  ]
 }
