@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-12-27T05:06:51Z",
+  "completed_at": "2026-12-27T05:08:40Z",
   "directories_visited": 44,
   "source_files": 366,
   "processed_archives": 0,
@@ -31,6 +31,30 @@
     {
       "source_path": "YemenBooks2023/book_12/f11.rar",
       "reason": "محتوى الملف صفحة برنامج انطلق بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب."
+    }
+  ],
+  "source_anomaly_count": 3,
+  "source_anomalies": [
+    {
+      "source_path": "YemenBooks2023/book_7/science_7th.rar",
+      "grade": 7,
+      "subject": "science",
+      "treatment": "inferred_part_1",
+      "reason": "يوجد ملف science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ جرى اعتماد ملف science_7th كجزء أول مع إبقاء اسم المصدر الأصلي."
+    },
+    {
+      "source_path": "YemenBooks2023/book_3/science_3rd.rar",
+      "grade": 3,
+      "subject": "science",
+      "treatment": "combined_full_copy",
+      "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة كاملة مجمعة، وليست جزءاً ثالثاً."
+    },
+    {
+      "source_path": "YemenBooks2023/book_2/science_2nd.rar",
+      "grade": 2,
+      "subject": "science",
+      "treatment": "unsegmented_complete_with_part_1_only",
+      "reason": "المصدر يحتوي ملفاً كاملاً غير مرقم وملف part1، ولا يظهر ملف part2؛ لم يُفترض وجود جزء ثانٍ غير موجود."
     }
   ]
 }
