@@ -79,9 +79,18 @@ jobs:
           assert full["version"] == 2 and full["books"], "Edition-aware catalogue is empty"
           assert report["unique_pdf_assets"] > 0, "No PDF assets were verified"
           assert {item["year"] for item in full["editions"]} == {2014, 2017}
+          assert full["curriculum"]["id"] == "yemen-national-curriculum"
+          assert all(item.get("curriculum_id") == full["curriculum"]["id"] for item in full["editions"]), "Print variants must share the same curriculum"
+          assert all(book.get("curriculum_id") == full["curriculum"]["id"] for book in full["books"]), "Book has a different curriculum identity"
+          assert all(book.get("needs_review") is False for book in full["books"]), "Unreviewed book records remain"
+          assert all(int(book.get("size_bytes", 0)) > 0 and int(book.get("page_count", 0)) > 0 for book in full["books"]), "Invalid PDF size/page count"
           assert all(book.get("download_url", "").startswith("https://github.com/") for book in full["books"])
           assert all(len(book.get("sha256", "")) == 64 for book in full["books"])
           assert len({book["id"] for book in full["books"]}) == len(full["books"]), "Duplicate edition-scoped book IDs"
+          family_edition_keys = [(book["book_family_id"], book["edition_year"]) for book in full["books"]]
+          assert len(set(family_edition_keys)) == len(family_edition_keys), "Duplicate same-year records inside a book-part family"
+          assert len(full.get("excluded_source_records", [])) >= 4, "Excluded source evidence is missing"
+          assert len(full.get("source_anomalies", [])) >= 3, "Source volume anomalies must remain documented"
           assert manifest["total_book_records"] == len(full["books"])
           print(json.dumps({
               "legacy_catalog_books": len(old["books"]),
