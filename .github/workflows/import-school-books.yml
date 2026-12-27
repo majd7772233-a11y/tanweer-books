@@ -102,6 +102,11 @@ jobs:
             echo "No catalogue or source-manifest changes to commit."
           else
             git commit -m "Import verified Yemen textbook source catalogue"
+            # The source crawl is long-running. The main branch may receive
+            # metadata-only corrections while it runs, so rebase the generated
+            # catalogue commit onto the newest main before pushing. Never force-push.
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
 
