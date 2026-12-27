@@ -1,36 +1,36 @@
 {
-  "completed_at": "2026-12-27T04:55:00Z",
+  "completed_at": "2026-12-27T05:06:51Z",
   "directories_visited": 44,
   "source_files": 366,
   "processed_archives": 0,
   "unchanged_archives_skipped": 362,
-  "excluded_source_count": 4,
   "full_books_v2_count": 362,
-  "legacy_catalog_count": 242,
+  "legacy_catalog_count": 198,
   "unique_pdf_assets": 360,
   "release_asset_count": 362,
   "release_unlinked_assets": 2,
-  "family_count": 204,
   "release_tag": "school-source-2014-2017",
   "release_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/tag/school-source-2014-2017",
   "fallback_release_untouched": "books-v1",
+  "excluded_source_count": 4,
+  "family_count": 204,
   "curriculum_model": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
   "excluded_sources": [
     {
-      "path": "YemenBooks2023/book_1/science_1st.rar",
-      "reason": "ملف مطابق تماماً للجزء الأول المعتمد من العلوم للصف الأول؛ مصدر مكرر للملف نفسه."
-    },
-    {
-      "path": "YemenBooks2023/book_1/science_part1_1th-old.rar",
+      "source_path": "YemenBooks2023/book_1/science_part1_1th-old.rar",
       "reason": "نسخة قديمة مستبدلة من الجزء الأول؛ احتُفظ بالنسخة الأحدث المعتمدة."
     },
     {
-      "path": "YemenBooks2023/book_9/arabic_part1_8th.rar",
+      "source_path": "YemenBooks2023/book_1/science_1st.rar",
+      "reason": "ملف مطابق تماماً للجزء الأول المعتمد من العلوم للصف الأول؛ مصدر مكرر للملف نفسه."
+    },
+    {
+      "source_path": "YemenBooks2023/book_9/arabic_part1_8th.rar",
       "reason": "ملف الصف الثامن مرفوع بالخطأ داخل مجلد الصف التاسع؛ النسخة الصحيحة محفوظة ضمن الصف الثامن."
     },
     {
-      "path": "YemenBooks2023/book_12/f11.rar",
-      "reason": "محتوى الملف صفحة برنامج «انطلق» بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب."
+      "source_path": "YemenBooks2023/book_12/f11.rar",
+      "reason": "محتوى الملف صفحة برنامج انطلق بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب."
     }
   ]
 }
