@@ -115,8 +115,45 @@ jobs:
             # metadata-only corrections while it runs, so rebase the generated
             # catalogue commit onto the newest main before pushing. Never force-push.
             git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
+            if git rebase origin/main; then
+              git push origin HEAD:main
+            else
+              git rebase --abort
+              # Another queued importer may have published the same data while
+              # this run was crawling. Skip only when every generated JSON file
+              # is semantically identical to origin/main (ignoring timestamps).
+              python - <<'PY'
+              import json
+              import subprocess
+              from pathlib import Path
+
+              ignored_timestamp_keys = {"generated_at", "updated_at", "completed_at"}
+
+              def normalize(value):
+                  if isinstance(value, dict):
+                      return {
+                          key: normalize(item)
+                          for key, item in sorted(value.items())
+                          if key not in ignored_timestamp_keys
+                      }
+                  if isinstance(value, list):
+                      return [normalize(item) for item in value]
+                  return value
+
+              for name in ("catalog.json", "catalog.v2.json", "source-manifest.json", "import-report.json"):
+                  local = json.loads(Path(name).read_text(encoding="utf-8"))
+                  remote_text = subprocess.check_output(
+                      ["git", "show", f"origin/main:{name}"], text=True
+                  )
+                  remote = json.loads(remote_text)
+                  if normalize(local) != normalize(remote):
+                      raise SystemExit(
+                          f"Remote catalogue differs from this run: {name}; refusing to skip or force-push."
+                      )
+
+              print("A concurrent run has already published the same verified catalogue; no push is needed.")
+              PY
+            fi
           fi
 
       - name: Upload import report
