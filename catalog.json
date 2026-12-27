@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T05:06:51Z",
-  "total_books": 198,
+  "generated_at": "2026-12-27T05:11:32Z",
+  "total_books": 197,
   "books": [
     {
       "id": "book_0_kindergarten_0",
@@ -264,7 +264,7 @@
       "subject_id": "science",
       "subject_name": "العلوم",
       "subject_icon": "🔬",
-      "title": "كتاب العلوم",
+      "title": "كتاب العلوم — ملف كامل غير مقسّم",
       "edition": "نسخة الغلاف 2017",
       "part_number": null,
       "asset_name": "science-2-0-26d455f9e71ad482.pdf",
@@ -414,7 +414,7 @@
       "subject_id": "science",
       "subject_name": "العلوم",
       "subject_icon": "🔬",
-      "title": "كتاب العلوم",
+      "title": "كتاب العلوم — نسخة مجمّعة (الجزءان 1 و2)",
       "edition": "نسخة الغلاف 2017",
       "part_number": null,
       "asset_name": "science-3-0-ec8134fd964e9e36.pdf",
@@ -1144,34 +1144,19 @@
       "updated_at": "Fri, 25 Aug 2023 05:25:45 GMT"
     },
     {
-      "id": "book_7_science_0",
-      "grade_id": 7,
-      "subject_id": "science",
-      "subject_name": "العلوم",
-      "subject_icon": "🔬",
-      "title": "كتاب العلوم",
-      "edition": "نسخة الغلاف 2017",
-      "part_number": null,
-      "asset_name": "science-7-0-c87d0d851d7ee095.pdf",
-      "size_bytes": 12720357,
-      "size_mb": 12.13,
-      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/science-7-0-c87d0d851d7ee095.pdf",
-      "updated_at": "Fri, 25 Aug 2023 05:25:45 GMT"
-    },
-    {
       "id": "book_7_science_1",
       "grade_id": 7,
       "subject_id": "science",
       "subject_name": "العلوم",
       "subject_icon": "🔬",
       "title": "كتاب العلوم — الجزء 1",
-      "edition": "نسخة الغلاف 2014",
+      "edition": "نسخة الغلاف 2017",
       "part_number": 1,
-      "asset_name": "science-7-0-164bb29e3c309f98.pdf",
-      "size_bytes": 16736750,
-      "size_mb": 15.96,
-      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/science-7-0-164bb29e3c309f98.pdf",
-      "updated_at": "Sun, 05 Oct 2014 17:32:57 GMT"
+      "asset_name": "science-7-0-c87d0d851d7ee095.pdf",
+      "size_bytes": 12720357,
+      "size_mb": 12.13,
+      "download_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/download/school-source-2014-2017/science-7-0-c87d0d851d7ee095.pdf",
+      "updated_at": "Fri, 25 Aug 2023 05:25:45 GMT"
     },
     {
       "id": "book_7_science_2",

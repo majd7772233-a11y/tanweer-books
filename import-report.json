@@ -1,11 +1,11 @@
 {
-  "completed_at": "2026-12-27T05:08:40Z",
+  "completed_at": "2026-12-27T05:11:32Z",
   "directories_visited": 44,
   "source_files": 366,
   "processed_archives": 0,
   "unchanged_archives_skipped": 362,
   "full_books_v2_count": 362,
-  "legacy_catalog_count": 198,
+  "legacy_catalog_count": 197,
   "unique_pdf_assets": 360,
   "release_asset_count": 362,
   "release_unlinked_assets": 2,
@@ -13,7 +13,7 @@
   "release_url": "https://github.com/majd7772233-a11y/tanweer-books/releases/tag/school-source-2014-2017",
   "fallback_release_untouched": "books-v1",
   "excluded_source_count": 4,
-  "family_count": 204,
+  "family_count": 203,
   "curriculum_model": "2014 and 2017 are print/cover variants of the same Yemeni curriculum, not separate curricula.",
   "excluded_sources": [
     {
@@ -40,14 +40,14 @@
       "grade": 7,
       "subject": "science",
       "treatment": "inferred_part_1",
-      "reason": "يوجد ملف science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ جرى اعتماد ملف science_7th كجزء أول مع إبقاء اسم المصدر الأصلي."
+      "reason": "يوجد science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ اعتمد هذا الملف كجزء أول مع إبقاء اسم المصدر الأصلي."
     },
     {
       "source_path": "YemenBooks2023/book_3/science_3rd.rar",
       "grade": 3,
       "subject": "science",
       "treatment": "combined_full_copy",
-      "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة كاملة مجمعة، وليست جزءاً ثالثاً."
+      "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة مجمعة كاملة، وليست جزءاً ثالثاً."
     },
     {
       "source_path": "YemenBooks2023/book_2/science_2nd.rar",

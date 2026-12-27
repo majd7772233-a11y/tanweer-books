@@ -9,7 +9,7 @@
     "YemenBooks2023/book_12/f11.rar": "محتوى الملف صفحة برنامج انطلق بصيغة HTML وليس كتاباً مدرسياً؛ أُخرج من فهرس الكتب."
   },
   "release_tag": "school-source-2014-2017",
-  "updated_at": "2026-12-27T05:06:51Z",
+  "updated_at": "2026-12-27T05:11:32Z",
   "directories_visited": [
     "https://class.appedtech.com/school/Student/Basic/",
     "https://class.appedtech.com/school/Student/Basic/2/",
@@ -19019,14 +19019,14 @@
       "grade": 7,
       "subject": "science",
       "treatment": "inferred_part_1",
-      "reason": "يوجد ملف science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ جرى اعتماد ملف science_7th كجزء أول مع إبقاء اسم المصدر الأصلي."
+      "reason": "يوجد science_part2_7th.rar ولا يوجد ملف part1 مسمى صراحة؛ اعتمد هذا الملف كجزء أول مع إبقاء اسم المصدر الأصلي."
     },
     {
       "source_path": "YemenBooks2023/book_3/science_3rd.rar",
       "grade": 3,
       "subject": "science",
       "treatment": "combined_full_copy",
-      "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة كاملة مجمعة، وليست جزءاً ثالثاً."
+      "reason": "النسخة ذات 308 صفحات تقابل مجموع الجزأين المنفصلين 162 + 146 صفحة؛ تعرض كنسخة مجمعة كاملة، وليست جزءاً ثالثاً."
     },
     {
       "source_path": "YemenBooks2023/book_2/science_2nd.rar",
